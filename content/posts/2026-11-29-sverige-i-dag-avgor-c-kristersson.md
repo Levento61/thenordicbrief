@@ -1,33 +1,31 @@
 ---
-title: "C:s förtroenderåd avgör Kristerssons öde – besked väntas i kväll"
-summary: "Centerpartiets förtroenderåd har sedan strax efter 13 sammanträtt om att släppa fram Ulf Kristersson. Något officiellt besked hade inte bekräftats av etablerade medier när texten uppdaterades."
+title: "C säger ja till Kristersson – 36 mot 23 i förtroenderådet"
+summary: "Centerpartiets förtroenderåd har beslutat att släppa fram Ulf Kristersson (M) som statsminister. Riksdagen röstar på måndag klockan 13."
 slug: "i-dag-avgor-c-s-fortroenderad-besked-om-kristersson-vantas-vid-13"
 section: sverige
 date: 2026-11-29T08:00:00
-updated: 2026-11-29T18:00:00
+updated: 2026-11-29T21:00:00
 featured: true
 sources:
-  - name: "SVT Nyheter (liveblogg)"
-    url: "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026?inlagg=74d362766f4930ab43ba508c3dedff20"
-  - name: "SVT Nyheter"
-    url: "https://www.svt.se/nyheter/inrikes/efter-cs-odesmote-det-har-hander-nu"
-  - name: "GP (TT)"
-    url: "https://www.gp.se/nyheter/sverige/thand-ringqvist-avgar-vid-forlust.6903543d-6d17-5665-b869-542eb38dd78e"
-  - name: "Bulletin (med hänvisning till Expressen)"
-    url: "https://bulletin.nu/uppgifter-dott-lopp-i-c-s-fortroenderad"
   - name: "TV4 Nyheterna"
-    url: "https://www.tv4.se/artikel/5uPn0c3UUkEGoq2ooXtozK/uppgifter-till-tv4-c-majoritet-saeger-ja-till-kristersson"
+    url: "https://www.tv4.se/artikel/64V6iN5NtXwEnOM23JaOw8/c-roestar-ja-till-kristersson-nu-kan-sverige-komma-vidare"
+  - name: "VT (TT)"
+    url: "https://www.vt.se/nyheter/inrikes/politik/artikel/splittrat-centerparti-rostar-ja-till-kristersson/r9myz65l"
+  - name: "Reuters via Devdiscourse"
+    url: "https://www.devdiscourse.com/article/international/4013647-swedens-centre-party-paves-way-for-return-of-centre-right-pm-kristersson"
+  - name: "Morgon-Tidningen"
+    url: "https://morgontidningen.se/2026/11/c-kommer-att-rosta-ja-till-kristersson/"
+  - name: "SVT Nyheter"
+    url: "https://www.svt.se/nyheter/inrikes/uppgifter-vice-partiledaren-gick-emot-thand-ringqvist"
 ---
-Centerpartiets förtroenderåd är partiets högsta beslutande organ mellan stämmorna. Rådet samlades strax efter klockan 13 på ett hotell i Stockholmsområdet och hade på eftermiddagen ännu inte lämnat något besked. De 59 ledamöterna ska ta ställning till om partiet ska släppa fram Ulf Kristersson (M) som statsminister. Det gäller en minoritetsregering med M, KD, L och C, och beslutet fattas med enkel majoritet.
+Efter eftermiddagens möte i Stockholm står det klart att Centerpartiet röstar ja till Ulf Kristersson som statsminister. I förtroenderådet, som består av medlemmar från hela landet, blev siffrorna 36 för och 23 emot. Beslutet innebär att C går in i en minoritetsregering tillsammans med M, KD och L.
 
-Enligt SVT kan mötet pågå till omkring klockan 18. Efter tre timmar riggades kameror i pressrummet, men partiet hade fortfarande inte angett någon tid för pressträffen. Före mötet protesterade människor utanför hotellet från klockan 11 tills ledamöterna gick in.
+Partiledaren Elisabeth Thand Ringqvist presenterade beskedet på en pressträff. ”Det är ett beslut som innebär att Sverige äntligen kan få en ny regering”, sade hon. Hon konstaterade samtidigt att partiet inte var enigt och att många centerpartister är besvikna, och underströk att även de behövs i partiet. Enligt henne föll möjligheten till en regering ledd av Socialdemokraterna på att Vänsterpartiet satte sina egna krav främst.
 
-Flera ledamöter gav sina besked innan de gick in. Skånes distriktsordförande Anders Edwall röstar ja. Effie Kourlos, ordförande i Jämtland, röstar nej, liksom Patrik Buddgård och Johan Krogh från Stockholms län. Både Buddgård och Krogh räknar med ett jämnt utfall. Ekonomisk-politiske talespersonen Martin Ådahl sade att han helst hade sett en mer ordnad process som fått ta längre tid. Vice partiledaren Rickard Nordin sade att han ser fram emot att ett beslut fattas. Enligt SVT var han en av dem som röstade nej till en Kristerssonregering när partiledningen möttes i torsdags.
+Kritiken inom partiet är tydlig. Jonas Naddebo, C:s ordförande i Stockholms stad, röstade nej och beskrev sig efteråt som mycket ledsen och besviken. Vice partiledaren Rickard Nordin hade enligt SVT:s tidigare rapportering röstat emot linjen när den behandlades i partiets verkställande utskott, men gett Thand Ringqvist sitt stöd som ledare oavsett utgång.
 
-TV4 rapporterade på lördagen om en intern och preliminär rösträkning: 29 ja, 22 nej och 8 oklara. För majoritet krävs 30 röster. Enligt Expressen visar däremot nejsidans egen kartläggning dött lopp: 28 ja, 28 nej och 3 osäkra.
+Ulf Kristersson skriver i en kommentar, återgiven av Reuters, att han ser fram emot omröstningen med stor ödmjukhet. Socialdemokraternas ledare Magdalena Andersson kritiserar beskedet och menar att C säger ja till en andra Tidöregering som är helt beroende av Sverigedemokraterna. Även Miljöpartiets språkrör riktar skarp kritik mot beslutet.
 
-Enligt TT avgår partiledaren Elisabeth Thand Ringqvist direkt om förtroenderådet säger nej, och Rickard Nordin tar då över.
+SD ingår inte i den planerade regeringen men behövs för att den ska få igenom förslag i riksdagen, däribland budgeten.
 
-Riksdagen röstar om Kristersson som statsminister på måndag klockan 13. Om han inte får tillräckligt stöd hålls en fjärde och sista omröstning före jul. Faller även den blir det extraval.
-
-Något officiellt besked från förtroenderådet hade inte bekräftats av etablerade medier när texten uppdaterades strax före klockan 18. The Nordic Brief uppdaterar när beskedet kommer.
+Riksdagen röstar om Kristersson på måndag klockan 13. Enligt Reuters räcker det att tre av C:s 25 riksdagsledamöter röstar ja eller avstår för att han ska få en ny mandatperiod. Några centerledamöter har sagt att de tänker rösta emot honom, men de väntas enligt nyhetsbyrån inte kunna stoppa honom.
