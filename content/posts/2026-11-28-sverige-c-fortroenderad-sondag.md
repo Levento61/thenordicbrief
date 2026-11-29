@@ -4,7 +4,7 @@ summary: "Skåne säger ja till Kristersson, Stockholms stad och Västra Götala
 section: sverige
 date: 2026-11-28T08:00:00
 updated: 2026-11-28T18:00:00
-featured: true
+featured: false
 sources:
   - name: "SVT Nyheter"
     url: "https://www.svt.se/nyheter/inrikes/nu-visar-c-distrikt-korten-vittnar-om-splittrat-parti"
