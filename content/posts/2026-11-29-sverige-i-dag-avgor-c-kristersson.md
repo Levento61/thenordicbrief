@@ -1,25 +1,30 @@
 ---
-title: "I dag avgör C:s förtroenderåd – besked om Kristersson väntas vid 13"
-summary: "Centerpartiets 59 ombud samlas i Stockholmsområdet för att avgöra om partiet ska släppa fram Ulf Kristersson (M) som statsminister. Enligt SVT ser det ut att bli jämnt in i det sista."
+title: "C:s ödesmöte pågår – beskedet om Kristersson kan dröja till kvällen"
+summary: "Centerpartiets förtroenderåd inledde sitt möte vid 13-tiden och kan enligt SVT hålla på till omkring klockan 18. Inget resultat hade rapporterats när texten uppdaterades."
 section: sverige
 date: 2026-11-29T08:00:00
+updated: 2026-11-29T15:00:00
 featured: true
 sources:
+  - name: "SVT Nyheter (liveblogg)"
+    url: "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026"
+  - name: "GP (TT)"
+    url: "https://www.gp.se/nyheter/sverige/thand-ringqvist-avgar-vid-forlust.6903543d-6d17-5665-b869-542eb38dd78e"
+  - name: "TV4 Nyheterna"
+    url: "https://www.tv4.se/artikel/5uPn0c3UUkEGoq2ooXtozK/uppgifter-till-tv4-c-majoritet-saeger-ja-till-kristersson"
   - name: "SVT Nyheter"
     url: "https://www.svt.se/nyheter/inrikes/vagvalet-i-dag-avgors-centerpartiets-hallning-i-regeringsfragn"
-  - name: "SVT Nyheter"
-    url: "https://www.svt.se/nyheter/inrikes/nu-visar-c-distrikt-korten-vittnar-om-splittrat-parti"
-  - name: "SVT Nyheter (liveblogg)"
-    url: "https://www.svt.se/nyheter/inrikes/senaste-nytt-om-val-2026?inlagg=3b53715342113499f1a4eeb8dcfb1ecf"
 ---
-Centerpartiets förtroenderåd, partiets högsta beslutande organ mellan stämmorna, sammanträder i dag söndag på en plats i Stockholmsområdet. Frågan är om partiet ska stödja Ulf Kristersson (M) som statsminister och ingå i en borgerlig minoritetsregering med M, KD och L – eller säga nej. Beskedet väntas klockan 13.00, enligt SVT.
+Centerpartiets förtroenderåd, partiets högsta beslutande organ mellan stämmorna, har inlett sitt möte i Stockholmsområdet. De 59 ledamöterna ska ta ställning till partiledningens förslag att släppa fram Ulf Kristersson (M) som statsminister i en minoritetsregering med M, KD, L och C.
 
-Rådet har 59 ombud. 50 av dem utses av partidistrikten, där varje distrikt har en given plats och övriga fördelas efter storlek. Centerkvinnorna, ungdomsförbundet CUF, Centerstudenter och partistyrelsen har två ombud var, och partiledaren ingår också.
+Mötet började vid 13-tiden och kan enligt SVT pågå till omkring klockan 18. Efteråt väntas en presskonferens, men någon tid för den hade inte meddelats. Inget resultat hade rapporterats när texten uppdaterades.
 
-Läget beskrivs som ovisst. SVT skriver att det ser ut att bli jämnt in i det sista, med flera osäkra ombud, men att ja-sidan enligt SVT:s källor hade övertaget på lördagskvällen.
+Några ledamöter gav besked före mötet. Skånedistriktets ordförande Anders Edwall sade att han röstar ja. Effie Kourlos från Jämtland sade att hon röstar nej. Samma besked kom från Patrik Buddgård och Johan Krogh, ordförande respektive vice ordförande för partidistriktet i Stockholms län. Både Buddgård och Krogh har talat om att det kan bli jämnt.
 
-Partiledaren Elisabeth Thand Ringqvist upprepade på lördagen att hon vill att partiet röstar ja till Kristersson. Enligt SVT:s källor har hon internt sagt att hon avgår om rådet säger nej.
+TV4 rapporterade på lördagskvällen, med hänvisning till källor, om en intern och preliminär rösträkning: 29 ja, 22 nej och 8 oklara. För majoritet krävs 30 röster.
 
-Beslutet får direkt betydelse för måndagens statsministeromröstning i riksdagen klockan 13. Kristersson faller bara om en majoritet av ledamöterna röstar nej, och SD har meddelat att partiet tänker tolerera en regering Kristersson i stället för att ingå i den. Skulle omröstningen ändå misslyckas har talmannen sagt att en fjärde omröstning hålls före jul. Blir även den ett nej utlyses extraval.
+Mycket står på spel för partiledaren Elisabeth Thand Ringqvist. Enligt TT avgår hon direkt vid ett nej, och då tar Rickard Nordin över. En central partikälla uppgav för TT före mötet att det fanns en stabil majoritet för ledningens linje.
+
+Riksdagens statsministeromröstning hålls på måndag klockan 13.
 
 The Nordic Brief uppdaterar när beskedet kommer.
