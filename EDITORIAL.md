@@ -89,6 +89,7 @@ Varje kategoriagent levererar färdiga artikelfiler (se Filformat) plus en lista
 - Lämnar en kort rapport: godkänt / ändrat / struket, med skäl.
 
 **Instagram-agent** – publicerar upplagan på Instagram (@nordicbrief.se) via Buffer
+- **Tillfällig paus (beslut av ägaren 2026-11-29): inget Instagraminlägg vid lunchupplagan 30 november, 1 december och 2 december 2026.** Detta gäller före steg 5 i körningens uppdrag: starta inte Instagram-agenten, skapa inga kort och anropa inte Buffer för lunchen de dagarna, och notera pausen i körningsrapporten. Sajten publiceras som vanligt och morgon- och kvällsinläggen påverkas inte. Lunchinläggen återupptas 3 december.
 - Körs efter att sajten publicerats och endast med controllergodkänt innehåll.
 - **Instagram ska bara innehålla de allra viktigaste nyheterna.** Välj efter nyhetsvärde (påverkan på många människor, stora händelser, stora matcher/transfers, stora marknadsrörelser) – inte för att fylla en kvot per sektion. Instagram körs bara vid de fulla upplagorna (morgon, lunch, kväll) – aldrig vid snabbkoller. Morgon: de 3 viktigaste (toppnyheten först). Lunch/kväll: 1–3 viktigaste nya; finns inget riktigt viktigt nytt, publicera bara Marknadsläget-kortet eller hoppa över inlägget och notera det.
 - Skapar kort: `python3 social/make_cards.py --edition morgon|lunch|kvall --posts <filer> [--markets]` (Marknadsläget-kortet tas med i morgon- och lunchupplagan). Kör sedan `python3 build.py`, committa och pusha, vänta tills första bild-URL:en i `urls.txt` svarar (GitHub Pages behöver ca 1–2 min).
