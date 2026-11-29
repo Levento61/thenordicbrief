@@ -1,6 +1,7 @@
 ---
 title: "C:s ödesmöte pågår – beskedet om Kristersson kan dröja till kvällen"
 summary: "Centerpartiets förtroenderåd inledde sitt möte vid 13-tiden och kan enligt SVT hålla på till omkring klockan 18. Inget resultat hade rapporterats när texten uppdaterades."
+slug: "i-dag-avgor-c-s-fortroenderad-besked-om-kristersson-vantas-vid-13"
 section: sverige
 date: 2026-11-29T08:00:00
 updated: 2026-11-29T15:00:00
