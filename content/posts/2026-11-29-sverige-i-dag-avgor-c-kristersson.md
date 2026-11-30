@@ -5,7 +5,7 @@ slug: "i-dag-avgor-c-s-fortroenderad-besked-om-kristersson-vantas-vid-13"
 section: sverige
 date: 2026-11-29T08:00:00
 updated: 2026-11-29T21:00:00
-featured: true
+featured: false
 sources:
   - name: "TV4 Nyheterna"
     url: "https://www.tv4.se/artikel/64V6iN5NtXwEnOM23JaOw8/c-roestar-ja-till-kristersson-nu-kan-sverige-komma-vidare"
