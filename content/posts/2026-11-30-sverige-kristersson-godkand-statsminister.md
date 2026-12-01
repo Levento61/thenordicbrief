@@ -3,7 +3,7 @@ title: "Kristersson godkänd som statsminister – 127 ja, 158 nej"
 summary: "Riksdagen har godkänt Ulf Kristersson (M) som statsminister för en regering av M, KD, L och C. Nu väntar regeringsförklaringen och ministerlistan."
 section: sverige
 date: 2026-11-30T16:55:00
-featured: true
+featured: false
 updated: 2026-12-01T08:00:00
 sources:
   - name: "Sveriges riksdag"
