@@ -1,21 +1,26 @@
 ---
-title: "VM-playoff i kväll: Sverige gästar Skottland i första mötet"
-summary: "Damlandslaget spelar i kväll första matchen i det avgörande VM-playoffet mot Skottland. Avspark 20.25 i Paisley, returen spelas i Sverige på lördag."
+title: "Sverige vann i Skottland – Olsson och Vinberg tog damlandslaget närmare VM"
+summary: "Damlandslaget vann det första playoffmötet mot Skottland med 2–0 i Paisley. Beata Olsson gjorde sitt första landslagsmål och Matilda Vinberg fastställde slutresultatet inför lördagens retur i Stockholm."
 section: fotboll
 date: 2026-12-01T18:00:00
-featured: true
+updated: 2026-12-02T08:00:00
+featured: false
 sources:
   - name: "Svensk Fotboll"
-    url: "https://www.svenskfotboll.se/nyheter/landslag/2026/11/dam-matchguide-skottland-borta/"
+    url: "https://www.svenskfotboll.se/nyheter/landslag/2026/12/damlandslaget"
   - name: "Sky Sports"
-    url: "https://www.skysports.com/football/news/13618354/scotland-and-wales-face-tough-2027-womens-world-cup-qualifiers-against-sweden-and-norway-but-can-they-spring-a-surprise"
-  - name: "ESPN"
-    url: "https://www.espn.co.uk/football/match/_/gameId/401916352/sweden-scotland"
+    url: "https://www.skysports.com/football/news/13618908/womens-world-cup-qualifying-play-offs-wales-and-scotland-beaten-but-republic-of-ireland-win-in-poland"
+  - name: "Flashscore"
+    url: "https://www.flashscore.com/news/soccer-world-cup-women-sweden-make-most-of-chances-to-earn-first-leg-lead-over-scotland-in-play-offs/lOH2nxX1/"
+  - name: "Svensk Fotboll (matchguide)"
+    url: "https://www.svenskfotboll.se/nyheter/landslag/2026/11/dam-matchguide-skottland-borta/"
 ---
-Det står en VM-biljett på spel när Sveriges damlandslag i kväll möter Skottland i första matchen av playoffets avgörande runda. Matchen spelas på St Mirren Park i Paisley med avspark 20.25 svensk tid och sänds i SVT. Returen går i Sverige på lördag 5 december klockan 16.00.
+Sverige har tagit ett stort kliv mot VM i Brasilien 2027. På St Mirren Park i Paisley vann Tony Gustavssons lag tisdagskvällens första playoffmatch mot Skottland med 2–0.
 
-Vinnaren av dubbelmötet tar sig till VM i Brasilien 2027. Av de åtta lag som vinner sina playoffdueller går sju direkt till mästerskapet, medan det åttonde får spela ett interkontinentalt kvalspel i februari.
+Skottland var det mest aktiva laget under stora delar av första halvlek, och efter drygt en halvtimme tvingade Erin Cuthbert Jennifer Falk till en räddning. Men det var Sverige som slog till. I den 42:a minuten nickade Matilda Vinberg ner bollen till Beata Olsson, som satte 1–0 – hennes första mål i landslaget. Strax innan hade den skotska backen Nicola Docherty tvingats kliva av efter en tuff duell.
 
-Sverige, rankat åtta i världen, har varit med i varje VM och har vunnit samtliga sju tidigare landskamper mot Skottland. Förbundskapten Tony Gustavsson varnar ändå för bortamatchen och beskriver den i förbundets matchguide som svår. I truppen har Rebecka Blomqvist ersatt Monica Jusu Bah.
+Efter paus fick Skottland inte till någon kvittering, och i den 81:a minuten avgjorde Vinberg själv efter en passning från Evelyn Ijeh. Falk fick göra ytterligare en räddning på ett skott från Amy Muir i andra halvlek.
 
-Skottland, under Melissa Andreatta, gick obesegrat genom gruppspelet men saknar sin skyttedrottning Caroline Weir, som gjort elva mål i kvalet. Hon är skadad och missar båda matcherna. Lagkapten väntas bli Erin Cuthbert.
+– Vi hade det tufft därute, sa målskytten Olsson till Svensk Fotboll.
+
+Returen spelas i Stockholm på lördag 5 december klockan 16.00. Skottland behöver nu vinna med två mål bara för att tvinga fram förlängning. Vinnaren av dubbelmötet är klar för VM, med reservation för att den sämst placerade av de åtta playoffvinnarna får gå vidare till ett interkontinentalt kvalspel i februari.
