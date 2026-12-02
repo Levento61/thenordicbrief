@@ -255,3 +255,25 @@
 2026-12-01 18:00 | ekonomi | Bitcoin studsar över 61 000 dollar – men ETF-utflödet fortsätter | https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day
 2026-12-01 18:00 | ekonomi | Oljan steg över 93 dollar – energibolagen drev Europas börser | https://www.journal-news.com/nation-world/nvidia-and-other-ai-stocks-rise-and-help-wall-street-recover-more-of-its-sell/article_7c7e9b47-3494-55de-afae-8bbf94b3debe.html
 2026-12-01 18:00 | ekonomi | Sobi in i OMXS30 – Wells Fargo inleder bevakning | https://borsvarlden.com/artiklar/sobi-tar-plats-i-omxs30-lifco-aker-ur
+2026-12-02 08:00 | sverige | Ådahl (C) vägrar förhandla budgeten med SD – sitter i finansutskottet | https://www.tv4.se/artikel/lQcqc0TVTDmcO031WUO3a/adahl-c-vaegrar-foerhandla-om-budgeten-med-sd
+2026-12-02 08:00 | sverige | Malmer Stenergard lämnar politiken – blir inte minister i nya regeringen | https://www.hn.se/nyheter/sverige/malmer-stenergard-lamnar-politiken.7d398172-3f30-578a-9141-1109a4dd681b
+2026-12-02 08:00 | sverige | Polisanställd i Luleå åtalas – sökte på grannar och släktingar | https://www.gp.se/nyheter/sverige/polisanstalld-atalas-kollade-upp-grannar.75819ac9-6027-5721-b60f-6d8cb48656e6
+2026-12-02 08:00 | sverige | Två svenskar gripna i Spanien – misstänks för människohandel | https://polisen.se/aktuellt/nyheter/nationell/2026/december/tva-svenskar-gripna-for-manniskohandel-i-spanien
+2026-12-02 08:00 | sverige | Uppgifter: Busch kan bli utrikesminister – Thand Ringqvist näringsminister | https://borsvarlden.com/artiklar/uppgifter-ebba-busch-kan-bli-ny-utrikesminister-aftonbladet
+2026-12-02 08:00 | fotboll | Sverige vann i Skottland – Olsson och Vinberg tog damlandslaget närmare VM (uppdaterad) | https://www.svenskfotboll.se/nyheter/landslag/2026/12/damlandslaget
+2026-12-02 08:00 | fotboll | Bayern krossade Hertha i cupen – första förlusten för Berlinlaget | https://fcbayern.com/de/news/2026/12/nachbericht-dfb-pokalspiel-fc-bayern-vs.-hertha-bsc
+2026-12-02 08:00 | fotboll | Skrällkväll i Copa del Rey – fyra La Liga-lag utslagna | https://unitel.bo/noticias/agencias/racing-levante-elche-y-rayo-caen-en-segunda-ronda-de-copa-del-rey-PH25228351
+2026-12-02 08:00 | fotboll | Thomas-Asante sänkte Ipswich – Coventry drog ifrån bottenstriden | https://www.skysports.com/football/coventry-city-vs-ipswich-town/report/559568
+2026-12-02 08:00 | fotboll | I kväll: Arsenal till Brentford – åtta matcher i Premier League | https://sportnewsafrica.com/en/news/premier-league-fixtures-midweek-schedule-and-kick-off-times-1-3-december-2026/
+2026-12-02 08:00 | fotboll | Pavard nickade Inter till kvartsfinal – Provedel räddade straff på övertid | https://www.goal.com/it/notizie/inter-genoa-risultato-voti-pagelle-marcatori-tabellino-cronaca/blta65ee3f97cec3d6c
+2026-12-02 08:00 | fotboll | Klart: Öster köper loss Keyano Marrah från Hammarby | https://www.fotbollskanalen.se/artiklar/allsvenskan/klart-hammarby-saljer-keyano-marrah
+2026-12-02 08:00 | fotboll | Norge och Island vann borta i VM-playoffet – Finland föll hemma | https://www.arabnews.com/football/england-netherlands-take-commanding-leads-in-womens-world-cup-playoffs-3014819
+2026-12-02 08:00 | ekonomi | Japan och Sydkorea upp i natt – Hongkong föll | https://www.kiro7.com/news/business/asian-stocks-mostly/NMKGP4ADC4ZRZLPWLBHJ3QAUJM/
+2026-12-02 08:00 | ekonomi | Bitcoin tillbaka under 60 000 dollar | https://www.swissinfo.ch/eng/stocks-pare-gains,-futures-fall-on-nvidia-comments:-markets-wrap/92471490
+2026-12-02 08:00 | ekonomi | Warren Buffett är död – blev 96 år | https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96
+2026-12-02 08:00 | ekonomi | I dag: ADP-jobbsiffror, Lagarde talar och Salesforce rapporterar | https://borsvarlden.com/artiklar/kalender-onsdag-2-december
+2026-12-02 08:00 | ekonomi | Tre tankfartyg träffade minor vid Hormuz – Brent nära 95 dollar | https://finance.yahoo.com/energy/articles/oil-prices-extend-gains-shipping-022130117.html
+2026-12-02 08:00 | ekonomi | Aktier har gått om bostaden som hushållens största tillgång | https://borsvarlden.com/artiklar/svenskarnas-nettoformogenhet-steg-under-q3-aktier-driver-uppgangen-seb-sparbarometer
+2026-12-02 08:00 | ekonomi | Fjärde raka plusdagen för Stockholmsbörsen – Axfood föll | https://borsvarlden.com/artiklar/fortsatt-uppgang-pa-stockholmsborsen-boozt-steg-pa-hojd-prognos-omxs30-index-okade-01-procent
+2026-12-02 08:00 | ekonomi | USA:s tioårsränta över 5 procent – lediga jobb på högsta nivån på 2,5 år | https://www.brecorder.com/news/40451710/gold-drops-as-dollar-firms-us-jobs-data-in-focus
+2026-12-02 08:00 | ekonomi | Tredje raka uppgången på Wall Street – chipaktierna ledde | https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-tuesday-1212026-nid01122026/
