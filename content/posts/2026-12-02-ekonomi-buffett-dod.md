@@ -3,7 +3,7 @@ title: "Warren Buffett är död – blev 96 år"
 summary: "Investeraren som byggde Berkshire Hathaway till ett av världens största bolag har avlidit. Beskedet kom från Berkshire efter att börsen i New York stängt på tisdagen."
 section: ekonomi
 date: 2026-12-02T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Fox Business"
     url: "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"

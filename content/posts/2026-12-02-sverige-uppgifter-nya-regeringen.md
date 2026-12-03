@@ -1,21 +1,22 @@
 ---
-title: "Uppgifter: Busch kan bli utrikesminister – Thand Ringqvist näringsminister"
-summary: "Inför fredagens regeringsförklaring pekar medieuppgifter ut KD-ledaren Ebba Busch som möjlig utrikesminister och C-ledaren Elisabeth Thand Ringqvist som trolig näringsminister. Inget är bekräftat."
+title: "Uppgifter: Ministerlistan är klar – Busch ser ut att bli utrikesminister"
+summary: "Enligt SVT är alla ministerposter i Kristerssons nya regering färdigförhandlade, och Dagens industri uppger att KD-ledaren Ebba Busch blir utrikesminister. Inget är bekräftat förrän på fredag."
 section: sverige
 date: 2026-12-02T08:00:00
-featured: false
+updated: 2026-12-03T08:00:00
+featured: true
 sources:
-  - name: "Finwire via Börsvärlden (med uppgifter från Aftonbladet och SvD)"
-    url: "https://borsvarlden.com/artiklar/uppgifter-ebba-busch-kan-bli-ny-utrikesminister-aftonbladet"
+  - name: "Finwire via Börsvärlden (med uppgifter från Di och SVT)"
+    url: "https://borsvarlden.com/artiklar/uppgifter-ebba-busch-uppges-bli-utrikesminister-samtliga-ministerposter-klara-disvt"
+  - name: "Yle (om SVT:s uppgifter)"
+    url: "https://yle.fi/a/7-10109785"
   - name: "TV4 Nyheterna"
     url: "https://www.tv4.se/artikel/1RnjwMqM522ASwb0rnhEBQ/kaellor-storstjaernan-kan-ryka-naer-nya-regeringen-tar-form"
 ---
-När utrikesminister Maria Malmer Stenergard (M) nu lämnar politiken tar spekulationerna om Ulf Kristerssons nya ministerlag fart. Enligt Aftonbladet kan KD-ledaren Ebba Busch bli ny utrikesminister. Uppgifterna är obekräftade.
+Fördelningen av ministerposterna mellan M, KD, L och C ska nu vara helt klar. Det sade SVT:s politiske reporter Tomas Nordenskiöld i Aktuellt på onsdagskvällen. Enligt honom finns en färdig lista, som hålls inom en mycket liten krets.
 
-Enligt de uppgifter som nyhetsbyrån Finwire sammanställt pekas Centerpartiets ledare Elisabeth Thand Ringqvist ut som ny näringsminister. Även C-riksdagsledamoten Niels Paarup-Petersen nämns som möjlig minister, medan Martin Ådahl – en av de centerpartister som röstade nej till Kristersson som statsminister – troligen blir utan post. Enligt samma uppgifter kan klimatminister Romina Pourmokhtari (L) lämna regeringen, med C-europaparlamentarikern Emma Ytterrell som tänkbar efterträdare.
+Den stora frågan är vem som efterträder Maria Malmer Stenergard (M) som utrikesminister. Dagens industri uppger, med hänvisning till källor i regeringskretsar, att KD-ledaren Ebba Busch ser ut att få posten. Enligt Di ska Ulf Kristersson ha erbjudit Malmer Stenergard att bli EU-minister för att frigöra utrikesdepartementet, men hon tackade nej. Hon har tidigare förnekat att hon skulle ha tvingats bort.
 
-SvD pekar också ut civilförsvarsminister Carl-Oskar Bohlin, äldreminister Anna Tenje, EU-minister Jessica Rosencrantz och sjukvårdsminister Elisabet Lann som ministrar som riskerar att få lämna.
+Om Busch flyttar till UD spekuleras det om att C-ledaren Elisabeth Thand Ringqvist kan ta över som näringsminister. Tidigare medieuppgifter har pekat ut flera sittande ministrar som riskerar att lämna regeringen när Centerpartiet ska få plats, men inga namn är bekräftade.
 
-Bakgrunden är att Centerpartiet nu ska in i regeringen, vilket gör att de övriga partierna måste avstå stolar. TV4 har tidigare rapporterat, med hänvisning till moderata källor, att C önskat näringsminister-, landsbygdsminister- och klimatministerposterna. Thand Ringqvist har förnekat att partiet krävt specifika ministerposter.
-
-Kristersson presenterar regeringen i samband med regeringsförklaringen i riksdagen fredag den 4 december.
+Samtliga uppgifter är obekräftade. Kristersson presenterar sina ministrar i samband med regeringsförklaringen i riksdagen på fredag.
