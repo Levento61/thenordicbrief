@@ -327,3 +327,13 @@
 2026-12-03 08:00 | ekonomi | Salesforce slog förväntningarna – men aktien rasade på svag prognos | https://borsvarlden.com/artiklar/salesforces-resultat-battre-an-vantat-men-aktien-foll-i-efterhandeln-pa-svag-guidning
 2026-12-03 08:00 | ekonomi | Femte raka plusdagen på Stockholmsbörsen – Saab och Volvo lyfte | https://www.marketmate.se/stockholmsborsen-stangning-saab-volvo-wall-street/
 2026-12-03 08:00 | ekonomi | Dow upp, Nasdaq ner – Nvidia drog ned teknikaktierna | https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-212554240.html
+2026-12-03 13:00 | sverige | Husqvarna drar ner med omkring 1 000 tjänster | https://www.borskollen.se/nyheter/27/husqvarna-varslar-om-stor-nedskarning-1-000-tjanster-forsvinner
+2026-12-03 13:00 | sverige | SD sänker M, KD och L:s budget – kan rädda övergångsbudgeten | https://www.gp.se/nyheter/sverige/sd-vi-rostar-inte-med-regeringen.d9702659-251d-54a8-a3ce-1f8bcbb8c64e
+2026-12-03 13:00 | fotboll | Bergvall och Tosin tillbaka i Tottenhams trupp mot Fulham | https://www.tottenhamhotspur.com/news/1269721/team-news-bergvall-tosin-available-maddison-latest-ahead-of-fulham
+2026-12-03 13:00 | fotboll | Spalletti litar på Kolo Muani – Milik tillbaka inför cupmatchen mot Sassuolo | https://football-italia.net/coppa-italia-juventus-v-sassuolo-line-ups-tv/
+2026-12-03 13:00 | fotboll | Pochettino vill se snabba värvningar i januari – United söker ny sportchef | https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle
+2026-12-03 13:00 | ekonomi | Bitcoin rasade under 53 000 dollar på kvantoro | https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto
+2026-12-03 13:00 | ekonomi | Valutasäkring mot norska kronan sänkte Clas Ohlson på börsen | https://www.placera.se/nyheter/clas-ohlson-rasar-efter-valutasmallen-i-norge-2026-12-03
+2026-12-03 13:00 | ekonomi | Lastbilstillverkare lyfte Europas börser – svag tjänstesektor i euroområdet | https://www.devdiscourse.com/article/international/4015843-stoxx-600-edges-higher-as-tech-industrials-lend-support-huang-testimony-awaited
+2026-12-03 13:00 | ekonomi | Lastbilsordrar lyfte Volvo – Stockholmsbörsen fortsatte uppåt | https://borsvarlden.com/artiklar/stockholmsborsen-inleder-torsdagen-optimistiskt-omxs30-index-okar-07-procent
+2026-12-03 13:00 | ekonomi | Tjänstesektorn tappar fart – PMI ned till 53,7 | https://finanstid.se/trogare-tillvaxt-i-tjanstesektorn
