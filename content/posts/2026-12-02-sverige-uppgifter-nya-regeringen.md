@@ -4,7 +4,7 @@ summary: "Enligt SVT är alla ministerposter i Kristerssons nya regering färdig
 section: sverige
 date: 2026-12-02T08:00:00
 updated: 2026-12-03T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Finwire via Börsvärlden (med uppgifter från Di och SVT)"
     url: "https://borsvarlden.com/artiklar/uppgifter-ebba-busch-uppges-bli-utrikesminister-samtliga-ministerposter-klara-disvt"
