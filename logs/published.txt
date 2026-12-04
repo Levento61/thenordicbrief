@@ -350,3 +350,18 @@
 2026-12-03 18:00 | ekonomi | Snowflake lyfte på stark rapport och utökat Microsoftavtal | https://finance.yahoo.com/markets/article/snowflake-stock-soars-on-solid-q3-revenue-expanded-microsoft-deal-220011428.html
 2026-12-03 18:00 | ekonomi | Wall Street öppnade nedåt – kryptoaktier rasade på krypteringsvarning | https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html
 2026-12-03 21:00 | ekonomi | Uppgifter: Tesla och SpaceX vill enas om sammanslagning före jul | https://finance.yahoo.com/markets/stocks/articles/tesla-spacex-race-strike-merger-173400047.html
+2026-12-04 08:00 | ekonomi | Kospi upp i natt – Tokyo vände ned | https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html
+2026-12-04 08:00 | ekonomi | Bitcoin föll mot 50 000 dollar – lägsta nivån sedan 2024 | https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html
+2026-12-04 08:00 | ekonomi | I dag: USA:s jobbrapport för november – sista stora siffran före Fed | https://www.bls.gov/schedule/2026/12_sched_list.htm
+2026-12-04 08:00 | ekonomi | Indiens centralbank höjde räntan med 0,5 procentenheter till 6 procent | https://upstox.com/news/market-news/economy/reserve-bank-of-india-hikes-repo-rate-to-6-here-are-key-takeaways-from-rbi-mpc-december-meeting/article-204475/
+2026-12-04 08:00 | ekonomi | Sjätte raka plusdagen på Stockholmsbörsen – Yubico rusade på kvantvarning | https://www.placera.se/nyheter/borsen-stanger-pa-plus-for-sjatte-dagen-i-rad-2026-12-03
+2026-12-04 08:00 | ekonomi | Dow bröt segersviten – cybersäkerhetsaktier lyfte på Wall Street | https://sg.finance.yahoo.com/news/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html
+2026-12-04 08:00 | fotboll | Tah blir kapten när decimerat Bayern öppnar Bundesliga-helgen | https://kicker.de/kompanys-optionen-fuer-den-schlussspurt-und-die-punkte-bei-paderborn-1277281/artikel
+2026-12-04 08:00 | fotboll | Frågetecken kring João Pedro inför Chelsea–Liverpool | https://sports.yahoo.com/soccer/articles/chelsea-vs-liverpool-premier-league-223035695.html
+2026-12-04 08:00 | fotboll | Getafe utslaget av Real Ávila – Sevilla vann med 7–1 i cupen | https://unitel.bo/noticias/agencias/resultados-de-la-segunda-ronda-de-la-copa-del-rey-KN25289298
+2026-12-04 08:00 | fotboll | Kort vila för Spurs före derbyt – serieledaren Arsenal kommer på besök | https://www.arsenal.com/node/68071
+2026-12-04 08:00 | fotboll | Kolo Muani avgjorde på straff – Juventus klart för kvartsfinal i cupen | https://football-italia.net/coppa-italia-r16-liveblog-juventus-vs-sassuolo/
+2026-12-04 08:00 | fotboll | Bologna–Roma öppnar Serie A-omgången – Juventus möter Udinese efter cupsegern | https://www.fantacalcio.it/news/calcio-italia/25_09_2026/serie-a-stabiliti-anticipi-e-posticipi-fino-alla-fine-del-girone-di-andata-498402
+2026-12-04 08:00 | fotboll | Bergvall räddade poäng åt Tottenham – Fulham höll 1–1 | https://www.espn.com/soccer/report/_/gameId/401878749
+2026-12-04 08:00 | sverige | Rödgröna samlas bakom en budget – regeringen vill förhandla i finansutskottet | https://www.altinget.se/artikel/allt-du-behover-veta-infor-dagen
+2026-12-04 08:00 | sverige | I dag tillträder fyrpartiregeringen – Kristersson läser regeringsförklaringen klockan 9 | https://www.altinget.se/artikel/allt-du-behover-veta-infor-dagen
