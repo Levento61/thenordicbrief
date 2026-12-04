@@ -1,17 +1,43 @@
 ---
-title: "Copa del Rey lottas från klockan 13 – storklubbarna gör entré"
-summary: "Lottningen av sextondelsfinalerna i spanska cupen börjar klockan 13.00. Real Madrid, Barcelona, Atlético Madrid och Real Sociedad kommer in i turneringen och ställs mot lag från lägre divisioner."
+title: "Real Madrid till Real Ávila – lottningen klar i Copa del Rey"
+summary: "Real Madrid ställs mot fjärdedivisionslaget Real Ávila, som slog ut Getafe, i spanska cupens sextondelsfinal. Barcelona ska till Real Zaragoza, Atlético Madrid till Arosa och Real Sociedad till Reus."
 section: fotboll
 date: 2026-12-04T13:00:00
+updated: 2026-12-04T18:00:00
 featured: false
 sources:
-  - name: "FútbolFantasy"
-    url: "https://www.futbolfantasy.com/laliga/noticias/156277-fecha-y-hora-del-sorteo-de-los-dieciseisavos-de-final-de-la-copa-del-rey"
-  - name: "SportAragón"
-    url: "https://www.sportaragon.com/futbol-aragon/sorteo-dieciseisavos-copa-rey-posibles-rivales-cruces-real-madrid-barcelona-atletico-real-sociedad/20261203100012164078.html"
+  - name: "El Folio"
+    url: "https://elfolio.es/sorteo-copa-del-rey-2026-2027-dieciseisavos/"
+  - name: "OKDiario"
+    url: "https://okdiario.com/deportes/asi-quedan-emparejamientos-dieciseisavos-final-copa-del-rey-21342686"
+  - name: "365Scores"
+    url: "https://www.365scores.com/es/news/sorteo-copa-del-rey-cruces-16vos-final/"
 ---
-Lottningen av Copa del Reys sextondelsfinaler börjar klockan 13.00 i det spanska fotbollsförbundets lokaler i Las Rozas utanför Madrid och sänds bland annat i Teledeporte och på förbundets egna kanaler. 32 lag är kvar: de 28 vinnarna från andra omgången samt Real Madrid, Barcelona, Atlético Madrid och Real Sociedad, som slapp de första omgångarna eftersom de spelar Supercupen.
+Lottningen av Copa del Reys sextondelsfinaler har nu genomförts i det spanska fotbollsförbundets lokaler i Las Rozas, och de fyra storklubbar som kom in i turneringen först nu får alla spela på bortaplan.
 
-De fyra Supercup-klubbarna lottas mot lag från så låg division som möjligt. Bland de klubbar från fjärdedivisionen Segunda Federación som är kvar finns Reus, Arosa och Real Ávila, som slog ut Getafe i veckan.
+Real Madrid ska möta Real Ávila – samma lag som i veckan slog ut Getafe. Barcelona lottades mot Real Zaragoza, Atlético Madrid ska till Arosa och Real Sociedad gästar Reus.
 
-Den geografiska uppdelningen i en nordlig och en sydlig grupp, som gällde i tidigare omgångar, är borttagen. Varje möte avgörs i en enda match på planen hos laget från lägst division, med förlängning och straffar vid behov. Möts två lag från samma division spelar det först lottade hemma. Sextondelsfinalerna spelas 15–17 december, åttondelsfinalerna i januari och finalen på La Cartuja i Sevilla den 24 april 2027.
+Real Madrid, Barcelona, Atlético och Real Sociedad hoppade över de inledande omgångarna eftersom de deltar i Supercupen. Varje möte avgörs i en enda match på planen hos laget från lägst division.
+
+Bland övriga matcher märks Sant Andreu–Valencia, Cartagena–Sevilla, Granada–Athletic Club och Girona–Alavés.
+
+Sextondelsfinalerna spelas 15–17 december. Exakta dagar och avsparkstider för de enskilda matcherna är ännu inte fastställda. Åttondelsfinalerna spelas i januari och finalen på La Cartuja i Sevilla den 24 april 2027.
+
+**Alla sextondelsfinaler (hemmalag först):**
+
+- Real Ávila–Real Madrid
+- Real Zaragoza–Barcelona
+- Arosa–Atlético Madrid
+- Reus–Real Sociedad
+- Sant Andreu–Valencia
+- Zamora–Real Betis
+- Cartagena–Sevilla
+- Antequera–Villarreal
+- Mirandés–Deportivo La Coruña
+- Rayo Majadahonda–Osasuna
+- Europa–Málaga
+- Granada–Athletic Club
+- Girona–Alavés
+- Cádiz–Sporting Gijón
+- Andorra–Tenerife
+- Castellón–Albacete

@@ -3,22 +3,24 @@ title: "USA tappade 6 000 jobb i november – väntat var en ökning"
 summary: "Den amerikanska sysselsättningen minskade oväntat i november, samtidigt som arbetslösheten sjönk till 4,0 procent. Beskedet kom dagar före Feds räntemöte."
 section: ekonomi
 date: 2026-12-04T08:00:00
-updated: 2026-12-04T15:00:00
+updated: 2026-12-04T18:00:00
 featured: false
 sources:
-  - name: "The Thursday Times"
-    url: "https://thursdaytimes.com/2026/12/04/news/economy/us-payrolls-fall-6000-november-unemployment-4-0/"
-  - name: "IUX24"
-    url: "https://www.iux24.com/news/sp-500-futures-trim-losses-following-weaker-than-expected-november-jobs-report-20261204/"
+  - name: "ABC News"
+    url: "https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982"
   - name: "Yahoo Finance"
-    url: "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
+    url: "https://sg.finance.yahoo.com/news/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html"
+  - name: "FXEmpire"
+    url: "https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783"
+  - name: "Reuters via MarketScreener"
+    url: "https://www.marketscreener.com/news/nasdaq-s-p-500-open-lower-as-nvidia-falls-on-report-of-delayed-quarterly-filing-ce7851d2dd8cff2c"
 ---
-Antalet jobb utanför jordbruket i USA minskade med 6 000 i november, enligt arbetsmarknadsrapporten som kom klockan 14.30 svensk tid. Förväntningarna låg på en ökning med omkring 90 000. Siffran för oktober revideras samtidigt ned från 165 000 till 144 000 nya jobb.
+Antalet jobb utanför jordbruket i USA minskade med 6 000 i november, enligt det amerikanska arbetsmarknadsdepartementets statistikbyrå BLS. Rapporten kom klockan 14.30 svensk tid. Ekonomer hade räknat med en ökning på omkring 86 000 jobb, enligt ABC News och FXEmpire. Oktobersiffran revideras samtidigt ned från 165 000 till 144 000 nya jobb, och sammantaget sänks september och oktober med 78 000 jobb.
 
-Arbetslösheten sjönk trots det till 4,0 procent, från 4,1 procent i oktober. Arbetskraftsdeltagandet minskade något, från 61,9 till 61,8 procent. Timlönerna i privat sektor steg med 0,2 procent från månaden före, mot väntade 0,3 procent, och med 3,0 procent i årstakt.
+Arbetslösheten sjönk trots det till 4,0 procent, från 4,1 procent i oktober, eftersom färre deltog i arbetskraften. Deltagandet minskade från 61,9 till 61,8 procent. Timlönerna steg med 0,2 procent från månaden före, mot väntade 0,3 procent, och med 3,0 procent i årstakt.
 
-Fritids- och besöksnäringen tappade 31 000 jobb och den offentliga sektorn 12 000. Vården ökade med 24 500 och industrin med 13 000.
+Rapporten kommer inför den amerikanska centralbanken Feds räntemöte, där beslut väntas den 9 december. Inflationen är fortsatt hög: Feds favoritmått, PCE-index, steg med 3,8 procent i årstakt i oktober. ABC News anger, med hänvisning till CME:s verktyg FedWatch, att sannolikheten för en höjning med en kvarts procentenhet är 91,5 procent.
 
-Rapporten kommer inför den amerikanska centralbanken Feds räntemöte nästa vecka. Före beskedet hade marknaden räknat med en räntehöjning.
+På Wall Street dämpade jobbsiffrorna enligt Reuters en del av oron för fler räntehöjningar, men tekniktunga Nasdaq föll ändå med 1,6 procent i öppningen. Dow Jones låg nära oförändrat.
 
-Terminerna på Wall Street pekade strax efter siffran åt olika håll: Dow Jones upp 0,2 procent, S&P 500 ned 0,4 procent och Nasdaq 100 ned 1,4 procent. Tekniksektorn var pressad redan före rapporten, sedan Wall Street Journal uppgett att OpenAI:s intäktstakt i slutet av november låg under bolagets interna mål.
+*Rättat 2026-12-04: Förväntningarna på jobbsiffran angavs tidigare till omkring 90 000; enligt ABC News och FXEmpire var de omkring 86 000. Uppgifter om enskilda branscher har strukits eftersom de inte kunnat bekräftas i etablerade källor.*
