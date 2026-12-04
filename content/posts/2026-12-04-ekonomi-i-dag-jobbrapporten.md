@@ -1,21 +1,24 @@
 ---
-title: "I dag: USA:s jobbrapport för november – sista stora siffran före Fed"
-summary: "Den amerikanska arbetsmarknadsrapporten publiceras 14.30 svensk tid. Ekonomer väntar sig 80 000–90 000 nya jobb och oförändrad arbetslöshet på 4,1 procent."
+title: "USA tappade 6 000 jobb i november – väntat var en ökning"
+summary: "Den amerikanska sysselsättningen minskade oväntat i november, samtidigt som arbetslösheten sjönk till 4,0 procent. Beskedet kom dagar före Feds räntemöte."
 section: ekonomi
 date: 2026-12-04T08:00:00
+updated: 2026-12-04T15:00:00
 featured: false
 sources:
-  - name: "U.S. Bureau of Labor Statistics"
-    url: "https://www.bls.gov/schedule/2026/12_sched_list.htm"
-  - name: "Reuters via Yahoo Finance"
-    url: "https://finance.yahoo.com/markets/articles/asian-shares-rise-tech-rally-022321528.html"
-  - name: "Axios"
-    url: "https://www.axios.com/2026/11/30/november-jobs-economic-data-preview"
+  - name: "The Thursday Times"
+    url: "https://thursdaytimes.com/2026/12/04/news/economy/us-payrolls-fall-6000-november-unemployment-4-0/"
+  - name: "IUX24"
+    url: "https://www.iux24.com/news/sp-500-futures-trim-losses-following-weaker-than-expected-november-jobs-report-20261204/"
+  - name: "Yahoo Finance"
+    url: "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-jobs-090432413.html"
 ---
-Dagens viktigaste makrosiffra är den amerikanska arbetsmarknadsrapporten för november, som statistikmyndigheten BLS publicerar klockan 08.30 lokal tid i Washington, 14.30 svensk tid.
+Antalet jobb utanför jordbruket i USA minskade med 6 000 i november, enligt arbetsmarknadsrapporten som kom klockan 14.30 svensk tid. Förväntningarna låg på en ökning med omkring 90 000. Siffran för oktober revideras samtidigt ned från 165 000 till 144 000 nya jobb.
 
-Enligt Reuters räknar ekonomer i genomsnitt med att antalet jobb utanför jordbruket ökade med 90 000 i november, medan Axios anger en förväntan på omkring 80 000. Arbetslösheten väntas ligga kvar på 4,1 procent. I oktober tillkom 165 000 jobb, mer än dubbelt så många som väntat.
+Arbetslösheten sjönk trots det till 4,0 procent, från 4,1 procent i oktober. Arbetskraftsdeltagandet minskade något, från 61,9 till 61,8 procent. Timlönerna i privat sektor steg med 0,2 procent från månaden före, mot väntade 0,3 procent, och med 3,0 procent i årstakt.
 
-Rapporten är den sista stora arbetsmarknadssiffran före den amerikanska centralbanken Feds räntemöte den 8–9 december. Enligt Reuters prissätter marknaden i det närmaste säkert en höjning av styrräntan med 0,25 procentenheter, med en mindre sannolikhet för en dubbelt så stor höjning.
+Fritids- och besöksnäringen tappade 31 000 jobb och den offentliga sektorn 12 000. Vården ökade med 24 500 och industrin med 13 000.
 
-Räntorna på amerikanska statsobligationer har stigit under veckan. Tioårsräntan låg i natt på 5,10 procent och tvåårsräntan på 4,88 procent, båda upp omkring 0,17–0,18 procentenheter under veckan.
+Rapporten kommer inför den amerikanska centralbanken Feds räntemöte nästa vecka. Före beskedet hade marknaden räknat med en räntehöjning.
+
+Terminerna på Wall Street pekade strax efter siffran åt olika håll: Dow Jones upp 0,2 procent, S&P 500 ned 0,4 procent och Nasdaq 100 ned 1,4 procent. Tekniksektorn var pressad redan före rapporten, sedan Wall Street Journal uppgett att OpenAI:s intäktstakt i slutet av november låg under bolagets interna mål.
