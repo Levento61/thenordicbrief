@@ -3,7 +3,7 @@ title: "Elpriset i södra Sverige på högsta nivån sedan 2022 i morgon"
 summary: "Fredagens dagspris i elområde 4 väntas bli 5,40 kronor per kilowattimme, den högsta nivån sedan augusti 2022. Svag vind i Tyskland, dyr gas och halverad nordisk kärnkraft driver upp priset."
 section: sverige
 date: 2026-12-03T18:00:00
-featured: true
+featured: false
 sources:
   - name: "Göteborgs-Posten (TT)"
     url: "https://www.gp.se/ekonomi/jatterusning-hogsta-elpriset-pa-flera-ar.9f8a7775-16f8-5e5f-9bf0-c7bb773b2636"
