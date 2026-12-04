@@ -62,7 +62,7 @@ def fit_lines(draw, text, name, sizes, width, max_lines):
     for s in sizes:
         f = font(name, s)
         lines = wrap(draw, text, f, width, 99)
-        if len(lines) <= max_lines:
+        if len(lines) <= max_lines and all(draw.textlength(l, font=f) <= width for l in lines):
             return f, lines, s
     f = font(name, sizes[-1])
     return f, wrap(draw, text, f, width, max_lines), sizes[-1]
