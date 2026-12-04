@@ -376,3 +376,4 @@
 2026-12-04 13:00 | ekonomi | Bitcoin nådde 50 000 dollar – utvecklare lovar kvantskydd | https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals
 2026-12-04 13:00 | ekonomi | Oljan faller – ökade lager i USA väger tyngre än Hormuz | https://www.thenationalnews.com/business/energy/2026/12/04/oil-prices-edge-lower-as-rising-us-supply-offsets-hormuz-disruption/
 2026-12-04 13:00 | ekonomi | Detaljhandeln i euroområdet växte igen i oktober | https://econotimes.com/Euro-Area-Retail-Volume-Rises-0-4-In-October-After-September-Drop-1783289
+2026-12-04 15:00 | ekonomi | USA tappade 6 000 jobb i november – väntat var en ökning (uppdatering) | https://thursdaytimes.com/2026/12/04/news/economy/us-payrolls-fall-6000-november-unemployment-4-0/
