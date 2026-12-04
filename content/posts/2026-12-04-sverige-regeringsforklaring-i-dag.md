@@ -1,19 +1,35 @@
 ---
-title: "I dag tillträder fyrpartiregeringen – Kristersson läser regeringsförklaringen klockan 9"
-summary: "Ulf Kristersson (M) presenterar i dag sin nya regering med M, C, L och KD. Regeringsförklaringen läses upp i riksdagen klockan 9 och regeringsskiftet blir formellt vid en konselj på slottet klockan 11.30."
+title: "Nya regeringen presenterad – Busch blir utrikesminister, Thand Ringqvist vice statsminister"
+summary: "Ulf Kristersson (M) har läst regeringsförklaringen och presenterat sina ministrar. Ebba Busch (KD) tar över Utrikesdepartementet och Elisabeth Thand Ringqvist (C) blir näringsminister och vice statsminister."
 section: sverige
 date: 2026-12-04T08:00:00
+updated: 2026-12-04T10:30:00
 featured: true
 sources:
-  - name: "Altinget"
-    url: "https://www.altinget.se/artikel/allt-du-behover-veta-infor-dagen"
-  - name: "Göteborgs-Posten (TT)"
-    url: "https://www.gp.se/nyheter/sverige/kristersson-presenterar-sina-ministrar-pa-fredag.8380bd5b-7045-5518-b0cb-34581aa76aee"
+  - name: "Ny Teknik (TT)"
+    url: "https://www.nyteknik.se/samhaelle/haer-aer-ministrarna-i-kristerssons-nya-regering/4519818"
+  - name: "Placera"
+    url: "https://www.placera.se/nyheter/hela-listan-har-ar-alla-ministrar-2026-12-04"
+  - name: "HejaOlika"
+    url: "https://hejaolika.se/artikel/ulf-kristerssons-regeringsforklaring-4-december-2026"
+  - name: "Placera (budgetbeskedet)"
+    url: "https://www.placera.se/nyheter/sd-kommer-att-stodja-regeringens-budgetforslag-2026-12-03"
 ---
-Sverige får i dag formellt en ny regering. Klockan 9 läser Ulf Kristersson (M) upp regeringsförklaringen i riksdagens kammare, och i samband med den meddelar han vilka statsråd som ska ingå. Regeringen består av Moderaterna, Centerpartiet, Liberalerna och Kristdemokraterna, som tillsammans har 136 mandat i riksdagen. S, V och MP har tillsammans 151.
+Statsminister Ulf Kristersson (M) har på fredagsförmiddagen läst upp regeringsförklaringen i riksdagen och presenterat den nya regeringen med Moderaterna, Centerpartiet, Liberalerna och Kristdemokraterna.
 
-Direkt efter regeringsförklaringen håller Kristersson en pressträff i riksdagshuset. Klockan 11.30 samlas den nya regeringen till skifteskonselj på Kungliga slottet under ledning av kung Carl XVI Gustaf, med kronprinsessan Victoria och talman Andreas Norlén närvarande. Talmannen överlämnar där förordnandet till statsministern, och kungen konstaterar att regeringsskiftet har skett. Dagen avslutas med det traditionella gruppfotot på Lejonbackens terrass.
+Ebba Busch (KD) blir utrikesminister efter Maria Malmer Stenergard (M), som lämnar posten. Elisabeth Thand Ringqvist (C) tar över som näringsminister och blir vice statsminister. Elisabeth Svantesson (M) fortsätter som finansminister, Gunnar Strömmer (M) som justitieminister och Pål Jonson (M) som försvarsminister.
 
-Vilka som blir ministrar är inte officiellt bekräftat. Klart är att utrikesminister Maria Malmer Stenergard (M) lämnar politiken och att arbetsmarknadsminister Johan Britz (L) lämnar regeringen för att bli Liberalernas ekonomisk-politiska talesperson. Enligt uppgifter i flera medier kan även fler nuvarande statsråd bytas ut, och flera namn har förekommit i spekulationerna om Centerpartiets ministrar. De slutliga namnen blir kända först när regeringsförklaringen läses upp.
+Bland övriga poster:
 
-Den nya regeringen ställs snabbt inför sitt första prov. Riksdagen röstar om budgeten redan onsdag 9 december, och regeringen riskerar att förlora omröstningen.
+- Benjamin Dousa (M) blir migrationsminister.
+- Johan Forssell (M) blir bistånds- och utrikeshandelsminister.
+- Anna Tenje (M) blir EU-minister.
+- Lina Nordquist (L) blir socialminister.
+- Simona Mohamsson (L) är utbildningsminister.
+- Romina Pourmokhtari (L) blir integrations- och jämställdhetsminister.
+- Emma Ytterell (C) blir miljö- och klimatminister.
+- Niels Paarup-Petersen (C) blir kultur- och demokratiminister.
+
+I regeringsförklaringen lovade Kristersson bland annat att bidragsreformen ska genomföras, att vårdköerna ska kortas och att staten ska ta över huvudansvaret för personlig assistans. Försörjningsstödet ska enligt beskedet stramas åt under 2027.
+
+Den nya regeringen ställs snabbt inför sitt första prov. Riksdagen beslutar om budgeten onsdag 9 december. SD har meddelat att partiet, om dess eget förslag faller, röstar för övergångsbudgeten, vilket öppnar för att den kan få majoritet mot de rödgrönas förslag.
