@@ -388,3 +388,22 @@
 2026-12-04 18:00 | ekonomi | Dollarn och de långa räntorna föll efter jobbsiffrorna | https://www.fxempire.com/forecasts/article/us-non-farm-payrolls-fall-by-6000-dollar-and-treasury-yields-retreat-1649783
 2026-12-04 18:00 | ekonomi | USA tappade 6 000 jobb i november – väntat var en ökning (uppdatering) | https://abcnews.com/Business/jobs-report-provide-snapshot-hiring-fed-weighs-interest/story?id=138596982
 2026-12-04 21:00 | ekonomi | Teknikraset fördjupas på Wall Street – Nasdaq ner över 2 procent (uppdatering) | https://finance.yahoo.com/markets/live/stock-market-today-friday-december-4-dow-sp-500-nasdaq-openai-november-jobs-report-140951828.html
+2026-12-05 08:00 | ekonomi | Bitcoin rasade under 42 000 dollar i natt – ether ned till 1 300 | https://szinas.com/en/ekonomika/ether-falls-to-1300-dollars-lowest-since-january-2023-bitcoin-hits-42000/
+2026-12-05 08:00 | ekonomi | Europas börser stod still på fredagen – men veckan blev stark | https://finwire.io/news/stock-markets-news/european-shares-close-a-solid-week-flat-amid-ai-doubts
+2026-12-05 08:00 | ekonomi | Guldet närmade sig 3 800 dollar – oljan föll | https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco
+2026-12-05 08:00 | ekonomi | Nvidia skjuter upp kvartalsrapporten – brister i den interna kontrollen | https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000095/q3fy27nt10-q.htm
+2026-12-05 08:00 | ekonomi | Plussviten bröts på Stockholmsbörsen – Clas Ohlson steg 7 procent | https://borsvarlden.com/artiklar/oregelbunden-avslutning-pa-stockholmsborsen-efter-stark-period
+2026-12-05 08:00 | ekonomi | Veckan som kommer: Fed väntas höja räntan – inflationssiffror dagen efter | https://www.newsquawk.com/headlines/week-in-focus-december-7-11th-2026---highlights-include-fomc-us-cpi-rba-rbnz-snb-boc-and-uk-gdp
+2026-12-05 08:00 | ekonomi | Teknikraset slog igenom på Wall Street – Nasdaq stängde ned 2,4 procent | https://finance.yahoo.com/technology/ai/articles/wall-st-futures-retreat-openai-103740450.html
+2026-12-05 08:00 | fotboll | Kaotiskt slut i Vitoria – Alavés räddade poäng på straff mot Espanyol | https://kirolakeitb.eus/es/futbol/equipos/alaves/2026/12/04/var-evita-remontada-alaves-descuento-ante-espanyol/
+2026-12-05 08:00 | fotboll | Ulreich räddade Bayern – Olises tidiga mål räckte mot Paderborn | https://www.kicker.de/bayern-gegen-paderborn-2026-bundesliga-5226908/spielbericht
+2026-12-05 08:00 | fotboll | Pobega sänkte Roma – Malen missade straff i Bologna | https://calciomercato.com/notizie/serie-a-bolgna-roma-live-cronaca-goal-e-azioni-salienti-formazioni-ufficiali-e-tabellino/blt7c88f38f9402ced4
+2026-12-05 08:00 | fotboll | Barcelona–Celta i kväll – det här spelas i Bundesliga och La Liga i dag | https://www.bundesliga.com/de/bundesliga/spieltag/2026-2027/12
+2026-12-05 08:00 | fotboll | Premier League i dag: Chelsea–Liverpool först ut – City till Brentford i kväll | https://www.nbcconnecticut.com/news/sports/soccer/premier-league-matchweek-14-schedule-how-to-watch-2026/3802161/
+2026-12-05 08:00 | fotboll | PSG vann i Toulouse trots utvisning – tionde raka ligasegern | https://news.footeo.com/2026/12/04/toulouse-psg-0-2-reduit-a-dix-paris-tient-bon-et-signe-une-dixieme-victoire-de-suite-en-ligue-1-19420
+2026-12-05 08:00 | sverige | Svenske forskaren Andreas Malm gripen i Paris – Frankrike vill utvisa honom | https://www.tv4.se/artikel/2ybR4wi5ZAmFm5F9ZiQSrK/svensk-forskare-greps-i-paris-ska-ha-utvisats-pa-oklara-grunder
+2026-12-05 08:00 | sverige | Elpriset i söder sjunker kraftigt efter fredagens toppnivåer | https://www.elbruk.se/timpriser-se4-malmo
+2026-12-05 08:00 | sverige | S om budgetuppgörelsen: ”Bulvanupplägg” – C:s besked dröjer | https://www.tv4.se/artikel/4fKPwUvbQJ5HFSyzJXSpA/budgetuppgoerelse-utan-c-tror-det-gar-igenom
+2026-12-05 08:00 | sverige | På måndag ljuder mobilerna – SE-Alert testas i hela landet | https://www.lansstyrelsen.se/jonkoping/om-oss/nyheter-och-press/nyheter---jonkoping/2026-11-26-den-7-december-testas-se-alert-i-hela-sverige.html
+2026-12-05 08:00 | sverige | Regeringen har utsett 23 statssekreterare – fyra ska samordna partierna | https://www.regeringen.se/pressmeddelanden/2026/12/nya-statssekreterare-i-regeringskansliet/
+2026-12-05 08:00 | sverige | Två unga svenskar gripna på Cypern – misstänks för mordplaner | https://www.tv4.se/artikel/4QozSANKa5PXu7MZLCRNqs/tva-svenskar-gripna-pa-cypern-foer-fyra-mordplaner
