@@ -4,7 +4,7 @@ summary: "Ulf Kristersson (M) har läst regeringsförklaringen och presenterat s
 section: sverige
 date: 2026-12-04T08:00:00
 updated: 2026-12-04T10:30:00
-featured: true
+featured: false
 sources:
   - name: "Ny Teknik (TT)"
     url: "https://www.nyteknik.se/samhaelle/haer-aer-ministrarna-i-kristerssons-nya-regering/4519818"
