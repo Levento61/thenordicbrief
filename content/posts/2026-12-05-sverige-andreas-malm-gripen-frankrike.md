@@ -1,21 +1,24 @@
 ---
-title: "Svenske forskaren Andreas Malm gripen i Paris – Frankrike vill utvisa honom"
-summary: "Lundaforskaren och klimataktivisten Andreas Malm greps av fransk polis på torsdagskvällen. Frankrikes inrikesminister säger att han hotar den allmänna ordningen."
+title: "Andreas Malm utvisad till Sverige – Frankrikes inrikesminister bekräftar"
+summary: "Frankrike utvisade på fredagen Lundaforskaren Andreas Malm, dagen efter att han greps i Paris. Hans advokat kallar anklagelserna grundlösa."
 section: sverige
 date: 2026-12-05T08:00:00
+updated: 2026-12-05T10:30:00
 featured: false
 sources:
   - name: "TV4 Nyheterna"
     url: "https://www.tv4.se/artikel/2ybR4wi5ZAmFm5F9ZiQSrK/svensk-forskare-greps-i-paris-ska-ha-utvisats-pa-oklara-grunder"
   - name: "Göteborgs-Posten"
     url: "https://www.gp.se/nyheter/varlden/forskaren-andreas-malm-gripen-i-frankrike-systern-extremt-farlig-utveckling.6b089b48-06b5-5adc-ac66-20619bbcaaa2"
+  - name: "Middle East Eye (AFP)"
+    url: "https://www.middleeasteye.net/live-blog/live-blog-update/france-expels-pro-palestinian-swedish-academic"
 ---
-Andreas Malm, universitetslektor vid Lunds universitet, författare och klimataktivist, greps av polis i Paris på torsdagskvällen efter att ha deltagit i ett politiskt möte i stadsdelen Ménilmontant, rapporterar TV4. Enligt uppgifter som TV4 återger gjordes gripandet av civilklädda poliser.
+Frankrike utvisade på fredagen Andreas Malm, universitetslektor vid Lunds universitet, författare och klimataktivist. Inrikesminister Laurent Nuñez har bekräftat utvisningen, rapporterar nyhetsbyrån AFP. Enligt ministern hade Malm inreseförbud och utgjorde ett hot mot den allmänna ordningen, eller åtminstone mot Frankrikes intressen. En källa med insyn i ärendet uppger för AFP att han sattes på ett plan till Stockholm.
 
-Frankrikes inrikesminister Laurent Nuñez har enligt The Guardian, som TV4 hänvisar till, sagt att Malm ska utvisas eftersom han hotar den allmänna ordningen och skadar franska intressen. Tidningen Le Parisien uppger att inrikesministeriet med kort varsel beslutat att han inte får vistas i landet och att han utvisats. Uppgiften om utvisning har inte bekräftats av svenska myndigheter.
+Malm greps i Paris på torsdagen. TV4 har rapporterat att det skedde efter ett politiskt möte i stadsdelen Ménilmontant. Han skulle på fredagen ha talat vid universitetet Paris 1 Panthéon-Sorbonne.
 
-Malm skulle på fredagen ha talat vid universitetet Paris 1 Panthéon-Sorbonne. Hans syster säger till GP att familjen inte fått veta varför han greps, men att de kopplar det till hans engagemang i Palestinafrågan. Enligt TV4 har Malm tidigare uttryckt stöd för både Palestina och Hamas, och i oktober nekades han inresa till Storbritannien.
+Malms advokat kallar behandlingen exempellös och anklagelserna grundlösa. Skälet till utvisningen uppges, enligt en källa till AFP, vara uttalanden som uppfattats som hyllningar av Hamas attack mot Israel den 7 oktober 2023. Enligt BBC, som AFP hänvisar till, har Malm medgett att han kallat attackerna den 7 oktober i grunden en befrielsehandling, samtidigt som han fördömt dödandet av civila.
 
-Utrikesdepartementet bekräftar att en svensk man i 50-årsåldern frihetsberövats i Frankrike den 3 december, men varken namnger honom eller bekräftar inreseförbudet. Ambassaden i Paris har enligt UD kontakt med franska myndigheter och anhöriga. Den franske vänsterpolitikern Jean-Luc Mélenchon, La France insoumise, har krävt att Malm släpps.
+Reaktionerna i Frankrike går isär. Vänsterledaren Jean-Luc Mélenchon har kritiserat agerandet, medan parlamentsledamoten Caroline Yadan menar att den akademiska friheten inte får bli en täckmantel för att förhärliga terrorism. I oktober nekades Malm även inresa till Storbritannien.
 
-Det är ännu oklart vilken rättslig grund beslutet vilar på, hur länge ett eventuellt inreseförbud gäller och om det kan överklagas.
+Svenska UD har tidigare bekräftat att en svensk man i 50-årsåldern frihetsberövades i Frankrike den 3 december, utan att namnge honom, och uppgett att ambassaden i Paris haft kontakt med franska myndigheter och anhöriga.
