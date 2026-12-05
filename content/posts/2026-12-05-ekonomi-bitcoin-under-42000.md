@@ -3,7 +3,7 @@ title: "Bitcoin rasade under 42 000 dollar i natt – ether ned till 1 300"
 summary: "Kryptoraset fortsatte under natten mot lördag. Bitcoin föll kortvarigt under 42 000 dollar och tvångsförsäljningar för miljarder dollar drog med sig marknaden."
 section: ekonomi
 date: 2026-12-05T08:00:00
-featured: true
+featured: false
 sources:
   - name: "S Ziņas"
     url: "https://szinas.com/en/ekonomika/ether-falls-to-1300-dollars-lowest-since-january-2023-bitcoin-hits-42000/"
