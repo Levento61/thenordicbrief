@@ -1,10 +1,15 @@
 ---
-title: "Protester stoppade Uniteds spelarbuss – matchen mot Coventry försenad"
-summary: "Supportrar blockerade Manchester Uniteds träningsanläggning och hindrade laget från att åka till Old Trafford. Matchen mot Coventry flyttades från 16.00 till 17.35."
+title: "United vann till slut – Pochettinos första seger efter bussblockaden"
+summary: "Matheus Cunha gjorde två mål när Manchester United slog Coventry med 3–1. Matchen sköts upp 95 minuter sedan supportrar blockerat lagets buss."
 section: fotboll
 date: 2026-12-05T18:00:00
+updated: 2026-12-05T21:00:00
 featured: false
 sources:
+  - name: "Yahoo Sports"
+    url: "https://sports.yahoo.com/soccer/article/manchester-united-gives-mauricio-pochettino-his-first-win-in-charge-after-kickoff-vs-coventry-city-delayed-due-to-fan-protest-183225757.html"
+  - name: "101 Great Goals"
+    url: "https://www.101greatgoals.com/football/premier-league/manchester-united-coventry-result-report-goals/"
   - name: "Fotbollskanalen"
     url: "https://www.fotbollskanalen.se/artiklar/premier-league/supporterprotester-infor-manchester-uniteds-match"
   - name: "ESPN"
@@ -12,10 +17,10 @@ sources:
   - name: "Goal"
     url: "https://www.goal.com/en/news/man-utd-situation-takes-turn-after-forceful-police-action-kick-off-time-confirmed/bltd86526f3af58147d"
 ---
-Manchester Uniteds hemmamatch mot Coventry fick skjutas upp drygt en och en halv timme. Avsparken flyttades från 16.00 till 17.35 svensk tid sedan protesterande supportrar hindrat laget från att lämna träningsanläggningen Carrington.
+Manchester United slog Coventry med 3–1 på Old Trafford på lördagskvällen och gav Mauricio Pochettino hans första seger som tränare för klubben.
 
-Omkring hundra personer samlades vid anläggningen under lördagen för att blockera spelarbussen, som en del av de återkommande protesterna mot klubbens ägare. Ett försök att i stället köra truppen i minibussar via en annan väg misslyckades, och fordonen fick vända tillbaka. Tränaren Mauricio Pochettino syntes vid grinden i samtal med polisen.
+Hemmalaget fick en drömstart. Matheus Cunha gjorde mål i både åttonde och tionde minuten, och Bruno Fernandes utökade till 3–0 efter en halvtimme. Jack Rudoni reducerade för Coventry på straff i 53:e minuten.
 
-Polisen röjde till slut vägen. Enligt uppgifter från brittiska journalister greps minst en person. Därefter kunde bussen lämna Carrington, och United meddelade i ett kort uttalande att avsparken försenats på grund av oförutsedda omständigheter.
+Segern bröt en svit på elva ligamatcher utan vinst. United ligger dock fortfarande under nedflyttningsstrecket.
 
-Matchen är viktig för United, som ligger på nedflyttningsplats med 8 poäng och enligt Fotbollskanalen har gått elva matcher i rad utan seger.
+Eftermiddagen började kaotiskt. Protesterande supportrar blockerade träningsanläggningen Carrington och hindrade spelarbussen från att köra till arenan. Avsparken försenades med 95 minuter, till 17.35 svensk tid. Pochettino klev själv ur bussen för att tala med polis och demonstranter.
