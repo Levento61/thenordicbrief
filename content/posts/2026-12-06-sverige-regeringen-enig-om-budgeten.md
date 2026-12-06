@@ -3,7 +3,7 @@ title: "Nya regeringen enig om budgeten – SD säger att inga förhandlingar p�
 summary: "Regeringspartierna har kommit överens om sin budget, med elstöd, billigare jordbruksdiesel och pengar till museer och SiS. Finansminister Elisabeth Svantesson tror på brett stöd i riksdagen – men SD förnekar att det förhandlas."
 section: sverige
 date: 2026-12-06T08:00:00
-featured: true
+featured: false
 sources:
   - name: "TV4 Nyheterna"
     url: "https://www.tv4.se/artikel/5UbeA7YdliEsAG0ZDUPwM6/svantessons-besked-om-budgeten-regeringen-oeverens"

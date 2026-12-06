@@ -1,27 +1,24 @@
 ---
-title: "Allt avgörs på Gamla Ullevi – Ekblom tillbaka i Örgrytes trupp"
-summary: "Örgryte och Varberg möts i kvalreturen klockan 14.00 efter 1–1 i första mötet. Viktor Ekblom är tillbaka i ÖIS trupp efter en lårskada."
+title: "Örgryte kvar i Allsvenskan – vann kvalreturen mot Varberg med 3–1"
+summary: "Örgryte slog Varberg med 3–1 på Gamla Ullevi och vann kvalet med sammanlagt 4–2. ÖIS spelar i Allsvenskan även 2027, medan Varberg blir kvar i Superettan."
 section: fotboll
 date: 2026-12-06T13:00:00
+updated: 2026-12-06T18:00:00
 featured: false
 sources:
-  - name: "ÖIS Fotboll"
-    url: "https://oisfotboll.se/2026/12/06/truppen-mot-varberg-hemma/"
-  - name: "Bollsvenskan"
-    url: "https://bollsvenskan.se/orgryte-tror-pa-ekblom-i-kvalreturen-tranade-fullt-startbesked-matchdag/"
-  - name: "Hur bra"
-    url: "https://hurbra.se/?p=58554"
-  - name: "Flashscore"
-    url: "https://www.flashscore.com/news/soccer-allsvenskan-all-square-after-first-leg-as-varberg-and-orgryte-fight-for-allsvenskan-place/4nnZZYMO/"
+  - name: "Göteborgs-Posten"
+    url: "https://www.gp.se/sport/orgryte-vann-far-spela-allsvenskan.33faa42f-5dd1-5d23-bfa3-3de9d6f0bb96"
+  - name: "Göteborgs-Posten"
+    url: "https://www.gp.se/sport/orgryte-kvar-i-allsvenskan.afc2bd78-9a3a-5477-acea-7bfc3776b401"
+  - name: "Tvmatchen"
+    url: "https://www.tvmatchen.nu/sport/fotboll/orgryte-kvar-i-allsvenskan-2027/"
+  - name: "Fotbollskanalen"
+    url: "https://www.fotbollskanalen.se/artiklar/allsvenskan-playoff/orgryte-mot-varberg-i-allsvenska-kvalet"
 ---
-Klockan 14.00 avgörs om Örgryte stannar i Allsvenskan eller om Varbergs BoIS tar platsen inför 2027. Kvalreturen spelas på Gamla Ullevi i Göteborg och allt står på noll efter 1–1 i det första mötet på Påskbergsvallen.
+Örgryte spelar i Allsvenskan även nästa säsong. På söndagseftermiddagen vann ÖIS kvalreturen mot Varbergs BoIS med 3–1 på Gamla Ullevi. Det första mötet i Varberg hade slutat 1–1, så Örgryte tog hem kvalet med sammanlagt 4–2. Matchen avgjordes under ordinarie tid. Varberg spelar i Superettan även 2027.
 
-Där gav Wilhelm Ärlig Varberg ledningen efter en hörna i den 33:e minuten. Bollen styrdes in via Örgrytes Mikael Dyrestam. Daniel Paulson nickade in kvitteringen i den 56:e minuten, även den efter en hörna, slagen av Adam Andersson.
+Rasmus Alm gav Örgryte ledningen strax före paus. Det var hans första mål för säsongen, och passningen kom från Viktor Ekblom, som var tillbaka i laget efter en lårskada. Anton Andreasson gjorde 2–0 i andra halvlek.
 
-Regeln om bortamål gäller inte. Slutar returen oavgjort blir det förlängning med två perioder på 15 minuter, och står det fortfarande lika avgörs kvalet på straffar.
+Varberg reducerade i den 71:a minuten genom Noah Johansson, efter förarbete av Jonathan Nilsson. Avgörandet kom på tilläggstid, när Christoffer Styffe nickade in 3–1 på inlägg från William Hofvander.
 
-**Truppen:** Örgryte släppte sin trupp på söndagsförmiddagen. Den största nyheten är att Viktor Ekblom är med. Han missade första mötet med en lårskada men tränade fullt på lördagen. Tränaren Andreas Holmberg sa till Fotbollskanalen, enligt Bollsvenskan, att han tror att Ekblom kan spela, men att det är oklart om han startar. Det beskedet skulle komma först på matchdagen. Aydarus Abukar är den enda spelaren som klubben listar som borta på grund av skada, känning eller sjukdom. Både Dyrestam och Michael Parker är med i truppen.
-
-Intresset för matchen är stort. Redan vid lunch på lördagen var nästan 9 000 biljetter sålda.
-
-Varberg slutade trea i Superettan och slog ut Östersund för att nå kvalfinalen. Örgryte tog sin kvalplats med en seger på sista omgången. Det var klubbens första säsong i Allsvenskan sedan 2009.
+I första halvlek tvingades Örgrytes Mikael Dyrestam kliva av skadad. Johan Hammar ersatte honom.

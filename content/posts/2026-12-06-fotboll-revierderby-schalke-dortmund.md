@@ -1,23 +1,28 @@
 ---
-title: "Revierderbyt tillbaka i Bundesliga – båda lagen kommer från förluster"
-summary: "Nykomlingen Schalke tar emot Dortmund klockan 15.30. Det är lagens första ligamöte sedan mars 2023, och både Schalke och Dortmund kommer från tunga förluster."
+title: "Guirassy avgjorde Revierderbyt – Dortmund vann med 1–0 på Schalke"
+summary: "Borussia Dortmund vann det första Revierderbyt i Bundesliga sedan mars 2023 med 1–0 borta mot Schalke. Serhou Guirassy gjorde matchens enda mål i den 19:e minuten. Före avspark rapporterades bråk på läktaren."
 section: fotboll
 date: 2026-12-06T13:00:00
+updated: 2026-12-06T18:00:00
 featured: false
 sources:
+  - name: "Sky Sport (Tyskland)"
+    url: "https://sport.sky.de/fussball/schalke-04-vs-dortmund/live/563413"
+  - name: "t-online"
+    url: "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59388/tor-der-erste-treffer-der-partie-schalke-dortmund-bundesliga-heute-live-ticker.html"
+  - name: "watson.ch"
+    url: "https://www.watson.ch/sport/borussia-dortmund/653582144-bundesliga-guirassy-schiesst-dortmund-zum-derbysieg-gegen-schalke"
+  - name: "t-online (liveticker, slutresultat)"
+    url: "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59388/erste-chance-nach-wenigen-sekunden-schalke-dortmund-bundesliga-heute-live-ticker.html"
+  - name: "Absolut Fussball"
+    url: "https://www.absolutfussball.com/deutschland/1-bundesliga/schalke-gegen-bvb-eskaliert-auf-der-tribuene-schon-vor-dem-anpfiff-94625354.html"
   - name: "DAZN"
     url: "https://www.dazn.com/de-DE/news/fussball/schalke-04-borussia-dortmund-aufstellung-kader-ausfaelle-alles-zum-revierderby-bundesliga/1sjbb581u8gyq1njrz9qpobirz"
-  - name: "DAZN Group (pressmeddelande)"
-    url: "https://dazngroup.com/press-room/revierderby-schalke-dortmund-live-exklusiv-dazn/"
-  - name: "Kicker"
-    url: "https://www.kicker.de/bundesliga/spieltag"
 ---
-Schalke 04 tar emot Borussia Dortmund i Bundesliga klockan 15.30 på Veltins-Arena i Gelsenkirchen. Schalke är nykomlingar, och lagen har inte mötts i ligan sedan 11 mars 2023. Enligt DAZN är det Revierderby nummer 161 i tävlingssammanhang och nummer 101 i Bundesliga.
+Borussia Dortmund vann det första Revierderbyt i Bundesliga sedan mars 2023. På Veltins-Arena slog laget Schalke 04 med 1–0. Det blev inga fler mål, men slutminuterna gav flera gula kort, bland annat två på tilläggstid.
 
-Inget av lagen har bra form. Schalke förlorade med 1–8 borta mot Paderborn. Efter matchen kritiserade tränaren Miron Muslic laget offentligt, och det ledde till en intern diskussion i truppen. Dortmund har förlorat två matcher i rad. Den senaste var 2–5 mot Eintracht Frankfurt i tyska cupen. För Dortmunds tränare Niko Kovac blir det första derbyt som tränare för BVB.
+Serhou Guirassy gjorde matchens enda mål i den 19:e minuten, framspelad av Maximilian Beier. Strax före paus hade Guirassy bollen i nät igen, men målet dömdes bort för offside. Schalkes Mertcan Ayhan varnades redan i den 15:e minuten. I paus byttes Adil Aouchiche ut mot Hwang Hee-chan.
 
-**Laguppgifter:** Schalke har en lång frånvarolista. Dina Ebimbe, Maximilian Wöber och Lasme är borta med lårproblem. Höjlund har opererat hälen, och Becker, Schallenberg och Vozar har fått bakslag i träningen. Hos Dortmund saknas Can och Konstantelias, som båda har korsbandsskador. Även Inacio (menisk), Kaba (axel), Karetsas (fotled) och Lerma (muskel) är borta. Marcel Sabitzer är däremot tillgänglig igen efter problem med vaden.
+Före avspark var det oroligt på läktarna. Enligt ögonvittnen som Absolut Fussball refererar till lämnade flera Dortmundsupportrar sitt bortaavsnitt strax före klockan 15 och sökte upp Schalkes fans på motsatt läktare. Videor i sociala medier ska visa slagsmål. Stewards gick emellan, och läget hade lugnat sig till avspark.
 
-DAZN tror att Dortmund ställer upp med Serhou Guirassy på topp och Bellingham på mittfältet. Hos Schalke väntas Loris Karius stå i mål.
-
-Matchen avslutar Bundesligas 12:e omgång tillsammans med Elversberg–Stuttgart klockan 17.30.
+Båda lagen gick in i derbyt efter tunga förluster. Schalke hade förlorat med 1–8 mot Paderborn, och Dortmund kom från 2–5 mot Eintracht Frankfurt i tyska cupen.
