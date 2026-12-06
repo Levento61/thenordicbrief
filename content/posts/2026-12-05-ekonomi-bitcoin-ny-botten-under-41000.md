@@ -3,7 +3,7 @@ title: "Ny botten för bitcoin – under 41 000 dollar på eftermiddagen"
 summary: "Förmiddagens återhämtning höll inte. Bitcoin föll på lördagseftermiddagen under 41 000 dollar, den lägsta nivån sedan januari 2024, innan kursen hämtade sig något."
 section: ekonomi
 date: 2026-12-05T18:00:00
-featured: true
+featured: false
 sources:
   - name: "Reuters via Global Banking & Finance Review"
     url: "https://www.globalbankingandfinance.com/bitcoin-down-13-8-41-399/"
