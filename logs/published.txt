@@ -485,3 +485,18 @@
 2026-12-07 08:00 | ekonomi | Svensk inflation på fredag – efter lyftet till 1,9 procent i november | https://www.scb.se/hitta-statistik/statistik-efter-amne/priser-och-ekonomiska-tendenser/priser/konsumentprisindex-kpi/pong/statistiknyhet/snabb-kpi-november-2026/
 2026-12-07 08:00 | ekonomi | Små rörelser i USA-terminerna – marknaden ser en räntehöjning som nästan säker | https://stocktwits.com/news-articles/markets/equity/dow-nasdaq-sp500-futures-slip-fed-nvidia-23-hour-trading/cN5WPeeR9tL
 2026-12-07 08:00 | ekonomi | Nu handlas amerikanska aktier nästan dygnet runt – nattsessionen startade i natt | https://www.nasdaq.com/23-5-trading
+2026-12-07 13:00 | sverige | Alla kommunala skolor i Fagersta stängda efter hot | https://www.eposten.se/nyheter/inrikes/brott/artikel/alla-skolor-i-fagersta-haller-stangt-efter-hot/rexgk7yl
+2026-12-07 13:00 | sverige | M efter finansutskottet: Budgeten har stöd | https://www.hn.se/nyheter/sverige/m-vi-har-stod-for-budgeten.ba639e1c-a87d-5f42-9d15-0dd4edbaf120
+2026-12-07 13:00 | sverige | Rättegången om Rönningemordet har inletts – den åtalade nekar till mord | https://www.gp.se/krim/rattegangen-inleds-mot-vilma-andersson.83ff762e-f2ff-5c0a-8907-d2f05c4416ad
+2026-12-07 13:00 | sverige | Tonåring gripen misstänkt för mordet i Jordbro | https://www.ekuriren.se/nyheter/inrikes/brott/artikel/tonarspojke-ihjalskjuten-i-jordbro-en-gripen/j82yzy1j
+2026-12-07 13:00 | fotboll | Barcelona utan Pedri och Lamine Yamal när City kommer till Camp Nou | https://www.espn.com/soccer/story/_/id/50702888/pedri-miss-barcelona-man-city-champions-league-game
+2026-12-07 13:00 | fotboll | Mbappé osäker inför Arsenal – Arteta vill bryta sviten av oavgjorda | https://www.espn.com.au/football/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal
+2026-12-07 13:00 | fotboll | Måndagskvällen: bottenstrid i Venedig och jumbo Málaga till Sevilla | https://www.tuttosport.com/news/calcio/serie-a/2026/12/07-153047204/venezia-sassuolo_probabili_formazioni_aggiornate_e_diretta_dove_si_vede_in_tv_e_streaming
+2026-12-07 13:00 | fotboll | Skadeoro i Manchester Uniteds försvar inför Leipzig | https://www.aol.co.uk/articles/manchester-united-injury-leny-yoro-064520000.html
+2026-12-07 13:00 | ekonomi | Binance flyttar bitcoin för miljarder av rädsla för kvantdatorer | https://www.coindesk.com/markets/2026/12/07/binance-moves-248-600-bitcoin-worth-usd11-billion-to-new-wallets-after-ai-warnings
+2026-12-07 13:00 | ekonomi | Bostadsägarnas prisförväntningar på årets lägsta nivå | https://www.placera.se/nyheter/boprisforvantningarna-pa-arslagsta-niva-2026-12-07
+2026-12-07 13:00 | ekonomi | Cyberaktier lyfter när försvar och verkstad tynger börsen | https://www.placera.se/nyheter/forsvarsaktier-sjunker-pa-sval-bors-2026-12-07
+2026-12-07 13:00 | ekonomi | Fler hushåll tror på stigande bostadspriser – trots väntade räntehöjningar | https://www.gp.se/ekonomi/fler-tror-pa-stigande-bostadspriser.34bf432c-d5d6-5259-9c7a-2543aa205fdf
+2026-12-07 13:00 | ekonomi | Oväntat ras för tyska industriorder i oktober | https://aktiencheck.de/artikel/industrieauftraege-oktober-minus-31-prozent-statt-plus-10-inlandsgeschaeft
+2026-12-07 13:00 | ekonomi | SBB:s plan för D-aktierna föll på extrastämman | https://www.placera.se/nyheter/sbb-s-forslag-om-aterkop-och-inlosen-av-d-aktier-faller-2026-12-07
+2026-12-07 13:00 | ekonomi | Vestas rasar efter nytt bladbrott – Europas börser står still | https://www.investing.com/news/economy-news/european-shares-edge-lower-as-tech-weighsgdp-data-fed-in-focus-5070140
