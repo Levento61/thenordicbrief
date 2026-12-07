@@ -3,7 +3,7 @@ title: "Nu handlas amerikanska aktier nästan dygnet runt – nattsessionen star
 summary: "Sedan söndag kväll kan amerikanska aktier handlas 23 timmar om dygnet, fem dagar i veckan. Nasdaq, NYSE Arca och Cboe är bland börserna som har gått över till det nya schemat."
 section: ekonomi
 date: 2026-12-07T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Nasdaq"
     url: "https://www.nasdaq.com/23-5-trading"
