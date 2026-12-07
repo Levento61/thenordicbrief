@@ -3,7 +3,7 @@ title: "Uppgifter: Man tog sig in i Ebba Buschs hem – Säpo har tagit över ut
 summary: "En man misstänks ha tagit sig in i utrikesminister Ebba Buschs (KD) bostad utanför Uppsala på lördagskvällen, enligt SVT. Mannen greps men har släppts, och Säkerhetspolisen leder nu förundersökningen om misstänkt hemfridsbrott."
 section: sverige
 date: 2026-12-06T18:00:00
-featured: true
+featured: false
 sources:
   - name: "TT via Göteborgs-Posten"
     url: "https://www.gp.se/nyheter/sverige/uppgift-man-tog-sig-in-hos-ebba-busch.ae49c4dd-ba76-575e-9e65-c4b041092f03"
