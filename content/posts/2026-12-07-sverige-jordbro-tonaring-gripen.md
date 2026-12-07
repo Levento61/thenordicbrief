@@ -3,7 +3,7 @@ title: "Tonåring gripen misstänkt för mordet i Jordbro"
 summary: "En pojke i övre tonåren har gripits misstänkt för mord efter att en 15-åring sköts ihjäl i Jordbro söder om Stockholm på söndagskvällen."
 section: sverige
 date: 2026-12-07T13:00:00
-featured: true
+featured: false
 sources:
   - name: "TT via Eskilstuna-Kuriren"
     url: "https://www.ekuriren.se/nyheter/inrikes/brott/artikel/tonarspojke-ihjalskjuten-i-jordbro-en-gripen/j82yzy1j"
