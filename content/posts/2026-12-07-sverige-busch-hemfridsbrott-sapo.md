@@ -3,7 +3,7 @@ title: "Säpo utreder intrång i Ebba Buschs hem"
 summary: "Åklagare bekräftar att ett misstänkt hemfridsbrott utanför Uppsala i lördags gäller utrikesminister Ebba Busch (KD). Säpo har tagit över förundersökningen."
 section: sverige
 date: 2026-12-07T18:00:00
-featured: true
+featured: false
 sources:
   - name: "Göteborgs-Posten/TT"
     url: "https://www.gp.se/nyheter/sverige/aklagare-bekraftar-att-hemfridsbrottet-ror-busch.cff6c1d3-59a0-5529-abb2-46aea9e06d4d"
