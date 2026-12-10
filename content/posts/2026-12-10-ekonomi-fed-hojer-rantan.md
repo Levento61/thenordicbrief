@@ -3,7 +3,7 @@ title: "Fed höjde räntan till 4–4,25 procent – räknar med fler höjningar
 summary: "Den amerikanska centralbanken höjde styrräntan med en kvarts procentenhet i ett enhälligt beslut och tecknar en bana med ytterligare minst två höjningar nästa år."
 section: ekonomi
 date: 2026-12-10T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Al Jazeera"
     url: "https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year"
