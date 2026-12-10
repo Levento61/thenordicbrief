@@ -1,30 +1,22 @@
 ---
-title: "Wall Street föll efter öppningen – Nvidia och Adobe tyngde, Broadcom steg"
-summary: "De amerikanska börserna vek nedåt under torsdagens första handelstimme, dagen efter Feds räntehöjning. Broadcom gick mot strömmen efter sin AI-rapport medan Nvidia, Adobe och Caterpillar föll."
+title: "Brett ras på Wall Street – Dow Jones ned över 1 300 poäng"
+summary: "Börserna i New York faller kraftigt på torsdagen, dagen efter Feds räntehöjning. Oro för inflationen och för finansieringen av AI-satsningarna tynger."
 section: ekonomi
 date: 2026-12-10T18:00:00
-featured: false
+updated: 2026-12-10T21:00:00
+featured: true
 sources:
-  - name: "Placera/Finwire"
-    url: "https://www.placera.se/telegram/wall-street-backar-efter-inflationssiffror-nvidia-faller-tungt-medan-broadcom-gar-mot-strommen-20261210"
-  - name: "Placera/Nyhetsbyrån Direkt"
-    url: "https://www.placera.se/telegram/new-york-blandat-i-oppningen-broadcom-upp-s-p-500-0-4-20261210"
-  - name: "Placera/Finwire"
-    url: "https://www.placera.se/telegram/usa-viktiga-bolag-klockan-16-09-caterpillar-faller-6-6-procent-20261210"
+  - name: "Yahoo Finance"
+    url: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
+  - name: "RollingOut (bygger på NBC News)"
+    url: "https://rollingout.com/2026/12/10/dow-plunges-1400-points-after-fed-rates/"
 ---
+Nedgången i New York har fördjupats kraftigt under torsdagen. Omkring klockan 20.35 svensk tid var Dow Jones ned 1 328 poäng, eller 2,6 procent, enligt Yahoo Finance. Det breda S&P 500 hade tappat 2,4 procent och teknikbörsen Nasdaq 2,5 procent. Tidigare under dagen var Dow som mest ned över 1 400 poäng. Siffrorna gäller pågående handel, inte stängning.
 
-Handeln i New York startade splittrad på torsdagen men blev snabbt tyngre. Ungefär en kvart in i handeln låg S&P 500 ned 0,4 procent och Dow Jones 0,9 procent, medan Nasdaq då var upp 0,4 procent, enligt Nyhetsbyrån Direkt.
+Bakom raset ligger flera saker. Federal Reserve höjde på onsdagen räntan till 4–4,25 procent och signalerade fler höjningar under 2027. Torsdagens statistik visade att den amerikanska inflationen var 3,7 procent i årstakt i november, även om priserna sjönk 0,1 procent jämfört med månaden innan.
 
-Klockan 16.19 svensk tid hade nedgången brett ut sig. S&P 500 stod då 1,6 procent lägre på 7 144,78 och Nasdaq Composite hade backat 1,4 procent till 23 715,44, enligt Finwire. Samtliga sektorer handlades på minus, med råvarubolag och industri sämst. Kurserna i artikeln avser läget under den första handelstimmen, inte stängning.
+Samtidigt har oron kring AI-investeringarna tagit ny fart. Bolaget Nscale har pausat ett stort datacenterprojekt i West Virginia med koppling till AI-bolaget Anthropic.
 
-Bakgrunden är Federal Reserves räntehöjning till 4–4,25 procent i går och signalen om fler höjningar nästa år. Enligt Finwire visade novembers inflationssiffror, som kom före öppningen, att inflationen fortfarande är förhöjd, vilket ökar trycket på centralbanken.
+**Nvidia** föll nästan 5 procent och även industrijätten **Caterpillar** tappade tungt. **Broadcom** gick däremot mot strömmen och handlades tidigare under kvällen högre, efter sin rapport i går kväll.
 
-**Broadcom** gick mot strömmen. Aktien steg över 7 procent i öppningen och låg kl. 16.19 kvar på ett plus kring 3,7 procent, efter att bolagets AI-försäljning och prognos övertygat.
-
-**Nvidia** föll däremot 3,9 procent vid samma tid. Samtidigt backade flera teknikaktier, bland dem Alphabet, Microsoft och Amazon, sedan det Nvidia-stödda bolaget Nscale skjutit upp ett datacenterbygge i West Virginia.
-
-**Adobe** sjönk 3,4 procent. Kvartalet levde upp till förväntningarna, men prognosen för helårets intäkter var lägre än analytikerna räknat med.
-
-Industribolagen hörde till de största förlorarna: **Caterpillar** föll 6,6 procent och Cummins nästan 4 procent strax efter klockan 16.10 svensk tid. Även Intel och Texas Instruments backade. Tesla och Meta var bland de få storbolag som steg.
-
-Den amerikanska tioårsräntan låg på 4,94 procent kl. 16.19, efter att strax efter öppningen ha varit uppe kring 4,99 procent. Bitcoin hade fallit tillbaka till omkring 48 000 dollar.
+Det så kallade skräckindexet VIX, som mäter den väntade svängigheten på börsen, hade stigit omkring 25 procent till knappt 26. Även bitcoin föll, med cirka 5 procent till runt 47 400 dollar.

@@ -3,7 +3,7 @@ title: "Kungen delade ut Nobelprisen – i kväll väntar banketten i Stadshuset
 summary: "Nio pristagare fick sina medaljer och diplom av kung Carl XVI Gustaf i Konserthuset i Stockholm. Firandet fortsätter med Nobelbanketten i Blå hallen."
 section: sverige
 date: 2026-12-10T18:00:00
-featured: true
+featured: false
 sources:
   - name: "The Canadian Press via Lethbridge Herald"
     url: "https://lethbridgeherald.com/news/national-news/2026/12/10/anne-carson-accepts-nobel-prize-in-literature-at-ceremony/"
