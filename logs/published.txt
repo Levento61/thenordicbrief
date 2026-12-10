@@ -565,3 +565,4 @@
 2026-12-10 13:00 | ekonomi | Schweiz centralbank lät räntan ligga kvar på noll – höjer inflationsprognosen | https://www.swissinfo.ch/eng/snb-steps-up-inflation-vigilance-but-keeps-rate-at-zero-again/92518388
 2026-12-10 13:00 | ekonomi | Stockholmsbörsen öppnade nedåt efter Fed – teknik och Investor tyngde | https://borsvarlden.com/artiklar/stockholmsborsen-inleder-nedat-bufab-sjunker-nagot-efter-nya-finansiella-mal
 2026-12-10 13:00 | ekonomi | Systemair växte men vinsten svek – aktien föll | https://www.prnewswire.co.uk/news-releases/systemair-ab-interim-report-q2-202627-aug--oct-302962981.html
+2026-12-10 15:00 | ekonomi | USA:s inflation 3,7 procent i november – priserna sjönk på en månad | https://finance.yahoo.com/economy/article/november-cpi-report-gas-got-cheaper-but-prices-are-still-broadly-rising-133802019.html
