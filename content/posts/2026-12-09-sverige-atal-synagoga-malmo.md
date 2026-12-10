@@ -3,7 +3,7 @@ title: "Man åtalas för iranskkopplade attackplaner mot synagogor i Malmö och 
 summary: "En 36-årig man åtalas för förberedelse till terroristbrott och grovt deltagande i en terroristorganisation. Enligt Säpo rör det sig om statsstyrd terrorism med koppling till Iran."
 section: sverige
 date: 2026-12-09T18:00:00
-featured: true
+featured: false
 sources:
   - name: "Säkerhetspolisen via TT"
     url: "https://via.tt.se/pressmeddelande/4679282/atal-for-terrorbrottslighet?lang=sv"
