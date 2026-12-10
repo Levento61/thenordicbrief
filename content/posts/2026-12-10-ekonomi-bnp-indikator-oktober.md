@@ -3,7 +3,7 @@ title: "Svensk ekonomi krympte i oktober – industrin backade"
 summary: "BNP-indikatorn från SCB visar att Sveriges ekonomi minskade med 0,4 procent i oktober, i stället för den uppgång som marknaden väntat sig. Produktionen inom industrin föll 2,5 procent."
 section: ekonomi
 date: 2026-12-10T13:00:00
-featured: true
+featured: false
 sources:
   - name: "Affärsvärlden/Finwire"
     url: "https://www.affarsvarlden.se/artikel/svenska-bnp-indikatorn-sjonk-i-oktober"
