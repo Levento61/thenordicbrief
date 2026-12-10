@@ -534,3 +534,23 @@
 2026-12-09 18:00 | sverige | Liberalerna utesluter förre partiledaren Maria Leissner | https://www.tv4.se/artikel/2OHYC9ird1cu9lAhccYopk/l-utesluter-tidigare-partiledaren-etikgranskning
 2026-12-09 18:00 | sverige | I morgon delas Nobelprisen ut – så ser Nobeldagen ut | https://www.konserthuset.se/program-och-biljetter/kalender/konsert/2026/nobelprisutdelning/
 2026-12-09 18:00 | sverige | Gul varning för snöfall i Stockholms län på torsdag | https://www.unt.se/nyheter/uppsala/artikel/gul-varning-for-sno-i-stockholms-lan-torsdag/jdqgd80r
+2026-12-10 08:00 | ekonomi | Asiens börser steg i natt – Nikkei nära 60 000 | https://www.news4jax.com/business/2026/12/10/asian-stocks-climb-and-us-futures-fall-after-the-fed-hikes-rates/
+2026-12-10 08:00 | ekonomi | Bitcoin pendlade kring 50 000 dollar efter Fed | https://www.coindesk.com/tech/2026/12/09/live-updates-bitcoin-challenges-usd50-000-ahead-of-fed-rate-hike
+2026-12-10 08:00 | ekonomi | Broadcoms AI-försäljning mer än tredubblades – lovar fortsatt kraftig tillväxt | https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html
+2026-12-10 08:00 | ekonomi | Fed höjde räntan till 4–4,25 procent – räknar med fler höjningar 2027 | https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year
+2026-12-10 08:00 | ekonomi | Guldet steg över 2 procent – dollarn backade efter Warsh | https://www.swissinfo.ch/eng/nasdaq-futures-fall-on-ai-worries,-treasuries-gain:-markets-wrap/92509541
+2026-12-10 08:00 | ekonomi | Nvidia lämnade in försenad rapport – Huangs lön sänks till en dollar | https://finance.yahoo.com/markets/stocks/articles/nvidia-files-delayed-10-q-221006962.html
+2026-12-10 08:00 | ekonomi | Wall Street raderade Fed-raset – stängde nästan oförändrat | https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html
+2026-12-10 08:00 | ekonomi | Warsh: Fick aldrig Vita husets mejl – Fed är oberoende | https://finance.yahoo.com/economy/live/fed-meeting-live-updates-fed-raises-rates-by-25-basis-points-for-the-second-time-this-year-190206747.html
+2026-12-10 08:00 | fotboll | Europa League i kväll: Milan–Sunderland och Lillestrøm i Sofia | https://www.uefa.com/uefaeuropaleague/news/02ac-223772d7b3e2-6d6a2851cd2c-1000--europa-league-matchday-6-briefing-milan-and-palace-resurge/
+2026-12-10 08:00 | fotboll | Thauvin i huvudrollen när Lens krossade Bodø/Glimt | https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/
+2026-12-10 08:00 | fotboll | Mjällby tar emot Pafos i Conference League i kväll | https://www.uefa.com/uefaconferenceleague/news/02ac-2237ada04332-db2d8088bf7c-1000--conference-league-matchday-5-briefing-brighton-welcome-monac/
+2026-12-10 08:00 | fotboll | Dortmund vann sent mot Inter – så gick onsdagens övriga CL-matcher | https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/
+2026-12-10 08:00 | fotboll | Sen vändning – Porto slog Liverpool på Anfield | https://www.aol.co.uk/articles/sainz-stuns-liverpool-porto-earn-220744000.html
+2026-12-10 08:00 | fotboll | Mbappé gjorde två när Real Madrid vann med 4–2 hos Arsenal | https://www.uefa.com/uefachampionsleague/news/02ac-2244b9dcbe25-4147e55a5c4c-1000--champions-league-highlights-and-round-up-real-madrid-win/
+2026-12-10 08:00 | sverige | Mannen i Ebba Buschs hem har förklarat sig – åtal kan komma före jul | https://bulletin.nu/mannen-i-ebba-buschs-hem-har-forklarat-sitt-besok
+2026-12-10 08:00 | sverige | Ingvar Carlsson blir riddare av Serafimerorden – först utanför kungahuset | https://www.regeringen.se/pressmeddelanden/2026/12/kungliga-riddarordnar-for-exceptionella-insatser/
+2026-12-10 08:00 | sverige | Järvaveckan ställs in nästa år – pengarna räcker inte | https://www.altinget.se/artikel/jarvaveckan-installd-saknas-finansiering
+2026-12-10 08:00 | sverige | Svensk 23-åring dömd till livstid i Danmark för att ha värvat unga till mordförsök | https://bulletin.nu/svensk-23-aring-doms-till-livstid-for-morduppdrag-i-danmark
+2026-12-10 08:00 | sverige | Navi Pillay tar emot fredspriset i Oslo – Israel uteblir | https://www.malaymail.com/news/life/2026/12/10/you-get-justice-someday-nobel-winner-pillay-takes-her-prize-and-her-message-to-oslo/246645
+2026-12-10 08:00 | sverige | Snö och Nobelavspärrningar – trög dag att ta sig fram i Stockholm | https://via.tt.se/pressmeddelande/4683299/sno-vantas-over-stockholm-trafikverket-ar-redo-ar-du?publisherId=44450&lang=sv
