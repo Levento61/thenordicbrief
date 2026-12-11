@@ -582,3 +582,28 @@
 2026-12-10 18:00 | sverige | Kungen delade ut Nobelprisen – i kväll väntar banketten i Stadshuset | https://lethbridgeherald.com/news/national-news/2026/12/10/anne-carson-accepts-nobel-prize-in-literature-at-ceremony/
 2026-12-10 18:00 | sverige | Uppföljning: Ett 40-tal olyckor i Stockholm på förmiddagen – risk för nya problem i morgon bitti | https://www.tv4.se/artikel/4GoUvgjMe9CX0DpC1WNoe/meteorologen-har-kommit-olycksnotiser-pa-loepande-band
 2026-12-10 21:00 | ekonomi | Brett ras på Wall Street – Dow Jones ned över 1 300 poäng (uppdaterad) | https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html
+2026-12-11 08:00 | ekonomi | Asiens börser föll kraftigt i natt – Kospi ned över 4 procent | https://www.wpxi.com/news/business/asian-shares-sink/ZNHAXU7HK42QBJYPM4Z3XWY4QQ/
+2026-12-11 08:00 | ekonomi | Bitcoin föll under 47 000 dollar – men på väg mot första plusveckan på tio veckor | https://finance.yahoo.com/markets/crypto/articles/bitcoin-dips-below-47k-set-024452951.html
+2026-12-11 08:00 | ekonomi | Dagen på marknaderna: brittisk BNP, oljerapport och tre Fed-talare | https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026
+2026-12-11 08:00 | ekonomi | Oljan föll över 2 procent – guldet under 3 660 dollar | https://www.wpxi.com/news/business/asian-shares-sink/ZNHAXU7HK42QBJYPM4Z3XWY4QQ/
+2026-12-11 08:00 | ekonomi | Wall Streets sämsta dag på fem veckor – Dow föll 1 587 poäng | https://finance.yahoo.com/markets/stocks/articles/dow-jones-suffers-worst-day-000100207.html
+2026-12-11 08:00 | ekonomi | Dollarn nära 21-månadershögsta – Japan varnar för svag yen | https://investinglive.com/news/investinglive-asia-pacific-market-news-asia-catches-wall-street-s-perfect-storm/
+2026-12-11 08:00 | fotboll | Bournemouths perfekta svit bröts – Plzeň vände och vann | https://www.skysports.com/football/news/13622442/bournemouth-2-3-viktoria-plzen-cherries-twice-lead-but-slip-to-defeat-against-czech-visitors-in-europa-league
+2026-12-11 08:00 | fotboll | Brighton tappade 2–0-ledning – Monaco kvar i toppen | https://www.skysports.com/football/news/13622443/brighton-2-2-monaco-edan-diop-scores-two-in-quick-succession-as-seagulls-collapse-in-conference-league
+2026-12-11 08:00 | fotboll | Høgh räddade Celtic med straff i 89:e minuten | https://www.skysports.com/football/omonia-nicosia-vs-celtic/report/577845
+2026-12-11 08:00 | fotboll | Juventus krossade Hapoel – tog över toppen i Europa League | https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-round-up-milan-outclass-sunderla/
+2026-12-11 08:00 | fotboll | Lillestrøm nära historisk seger – Levski kvitterade sent | https://www.flashscore.com/news/levski-snatch-late-draw-with-89th-minute-equaliser-in-six-goal-thriller-against-lillestrom/pCvzytMs/
+2026-12-11 08:00 | fotboll | Málaga sparkar tränaren – utan seger i La Liga | https://thestar.com.my/sport/football/2026/12/10/soccer-malaga-sack-manager-funes-after-winless-start-to-laliga-season
+2026-12-11 08:00 | fotboll | Milan körde över Sunderland – tre mål före paus | https://www.uefa.com/uefaeuropaleague/news/02ac-2246bd430f71-2699961b9122-1000--europa-league-matchday-6-round-up-milan-outclass-sunderla/
+2026-12-11 08:00 | fotboll | Mjällby föll mot Pafos – avancemanget avgörs mot Atalanta | https://www.uefa.com/uefaconferenceleague/news/02ac-2246ba8db3f8-6e71141c9200-1000--uefa-conference-league-matchday-5-round-up-monaco-hold-brig/
+2026-12-11 08:00 | fotboll | Nketiah räddade poäng för Crystal Palace i Polen | https://www.beinsports.com/en-us/soccer/uefa-europa-league/articles/jagiellonia-bialystok-2-2-crystal-palace-nketiahs-superb-header-salvages-point-2026-12-10
+2026-12-11 08:00 | fotboll | Tel tillbaka för Tottenham – Odobert borta till slutet av januari | https://www.tottenhamhotspur.com/news/1270829/hull-vs-spurs-every-word-of-roberto-de-zerbis-pre-match-press-conference
+2026-12-11 08:00 | sverige | C stödde inte krav på att återuppta UNRWA-biståndet | https://bulletin.nu/centerpartiet-rostar-ner-egna-bistandskravet
+2026-12-11 08:00 | sverige | Dom i dag mot fyra pojkar för mord i Norrköping och Oslo | https://via.tt.se/pressmeddelande/4685314/dom-i-arende-om-mord-i-norrkoping-och-oslo?publisherId=3235540&lang=sv
+2026-12-11 08:00 | sverige | Folkspel medger fel – miljoner av spelöverskottet stannade i egen kassa | https://bulletin.nu/folkspel-lade-400-miljoner-av-spelpengarna-i-egen-kassa
+2026-12-11 08:00 | sverige | Dataintrång hos Gudrun Sjödén – kunders adresser och köphistorik åtkomna | https://via.tt.se/pressmeddelande/4684821/gudrun-sjoden-informerar-om-dataintrang-som-beror-kunduppgifter?publisherId=3243105&lang=sv
+2026-12-11 08:00 | sverige | Ica drar tillbaka julreklam efter kritik från kristna | https://bulletin.nu/ica-stoppar-jesusreklamen-anklagas-for-dubbelmoral
+2026-12-11 08:00 | sverige | Influensa och covid sprids snabbt – FHM uppmanar riskgrupper att vaccinera sig | https://bulletin.nu/influensa-och-covid-okar-kraftigt-verkligen-dags-nu-2
+2026-12-11 08:00 | sverige | Regeringen säger ja till nya stamnätsledningar mellan Tierp och Sigtuna | https://via.tt.se/pressmeddelande/4684624/regeringen-ger-gront-ljus-till-nya-kraftledningar-svenska-kraftnat-satsar-pa-uppsalaregionen?publisherId=3235391&lang=sv
+2026-12-11 08:00 | sverige | Anne Carson fick Blå hallen att delta i en dikt – så blev Nobelbanketten | https://www.sn.se/nyheter/inrikes/nobel/artikel/krabbtaska-och-interaktiv-dikt-pa-nobelbanketten/jo518o1l
+2026-12-11 08:00 | sverige | Nästan tre miljarder till polisen saknas i övergångsbudgeten | https://bulletin.nu/miljarder-till-polisen-uteblir-strommer-skyller-pa-s
