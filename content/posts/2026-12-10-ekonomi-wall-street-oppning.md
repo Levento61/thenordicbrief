@@ -4,7 +4,7 @@ summary: "Börserna i New York faller kraftigt på torsdagen, dagen efter Feds r
 section: ekonomi
 date: 2026-12-10T18:00:00
 updated: 2026-12-10T21:00:00
-featured: true
+featured: false
 sources:
   - name: "Yahoo Finance"
     url: "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-10-dow-sp-500-nasdaq-cpi-report-jensen-huang-135446470.html"
