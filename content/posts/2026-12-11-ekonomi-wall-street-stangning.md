@@ -3,7 +3,7 @@ title: "Wall Streets sämsta dag på fem veckor – Dow föll 1 587 poäng"
 summary: "Raset på Wall Street höll i sig till stängningen på torsdagen. Dow Jones tappade drygt 3 procent när Feds räntebesked, envis inflation och oro för finansieringen av AI-bygget skrämde investerarna."
 section: ekonomi
 date: 2026-12-11T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Yahoo Finance"
     url: "https://finance.yahoo.com/markets/stocks/articles/dow-jones-suffers-worst-day-000100207.html"
