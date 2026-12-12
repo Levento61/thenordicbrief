@@ -3,7 +3,7 @@ title: "Chipaktier lyfte Nasdaq på fredagen – men Wall Street fick tung minus
 summary: "Nasdaq steg drygt 1 procent på fredagen när halvledaraktierna återhämtade sig, medan Dow Jones föll. Över veckan tappade både Dow och S&P 500 omkring 3 procent."
 section: ekonomi
 date: 2026-12-12T08:00:00
-featured: true
+featured: false
 sources:
   - name: "TipRanks"
     url: "https://www.tipranks.com/news/wall-street-closes-out-losing-week-for-stocks"
