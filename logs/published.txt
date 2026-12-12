@@ -660,3 +660,13 @@
 2026-12-12 13:00 | sverige | Elprisstriden hårdnar – S kräver krispaket före jul, Bohlin bjuder in Dadgostar | https://www.fokus.se/politik/s-och-regeringen-i-storgral-om-elstodet/
 2026-12-12 13:00 | sverige | SD säger nej till extra pengar för public service i marknätet | https://www.gp.se/kultur/sd-nej-till-marknatsstod-till-public-service.9c2c285c-9ad4-5776-a664-035fa09e22da
 2026-12-12 13:00 | sverige | SVT slutar sända Guldbaggegalan – januarigalan blir den sista | https://www.gp.se/kultur/svt-slutar-sanda-guldbaggegalan.118d4cfd-f2b7-5eca-8409-53051199d0a0
+2026-12-12 18:00 | ekonomi | Ledger varnar bitcoinägare – säkerhetsbrist i äldre app kan röja privata nycklar | https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw
+2026-12-12 18:00 | ekonomi | Uppgifter: Netflix tar USA-rättigheterna till fotbolls-VM 2030 och 2034 | https://www.koreatimes.co.kr/world/20261212/netflix-wins-us-rights-to-stream-fifa-world-cup-ny-post-reports
+2026-12-12 18:00 | fotboll | Como jagar topp fyra mot formstarka Bologna – Emil Holm saknas | https://www.tuttosport.com/news/calcio/serie-a/como/2026/12/11-153225121/fabregas_senza_paura_ce_la_giochiamo_con_le_top_ma_con_2_giorni_di_recupero_
+2026-12-12 18:00 | fotboll | Dortmund vann med 4–2 mot Augsburg – fyra mål på fasta situationer före paus | https://www.t-online.de/sport/fussball/bundesliga/id_101574152/bvb-borussia-dortmund-bezwingt-augsburg-und-zieht-fc-bayern-davon.html
+2026-12-12 18:00 | fotboll | Mållöst och visslingar när Cagliari tog emot Venezia | https://www.calciomercato.com/notizie/cagliari-venezia-live/blt03885b8e61d8dba5
+2026-12-12 18:00 | fotboll | Två hattricks och 3–3 – Levante tappade trebollsledning mot Alavés | https://actualidadvalencia.com/levante-alaves-empate-3-3-toni-martinez/
+2026-12-12 18:00 | sverige | Ringhals 4 startar först på luciamorgonen – inte i kväll | https://group.vattenfall.com/se/nyheter-och-press/nyheter/2026/lackage-i-reaktorkylpump--ringhals-4-tas-ur-drift
+2026-12-12 18:00 | sverige | Svenskt Näringsliv svänger – vill nu ha elstöd även till företag | https://bulletin.nu/svenskt-naringsliv-tanker-om-vill-ha-elstod-till-foretag
+2026-12-12 18:00 | sverige | Vattenfall-chefens lön får kritik mitt i elpriskrisen | https://bulletin.nu/vattenfalls-vd-tjanar-1-6-miljoner-i-manaden-far-kritik
+2026-12-12 18:00 | sverige | Ådahl stannar i Centerpartiet trots SD-kritiken | https://bulletin.nu/c-rebellen-adahl-stannar-vill-inte-trycka-gront-for-sd
