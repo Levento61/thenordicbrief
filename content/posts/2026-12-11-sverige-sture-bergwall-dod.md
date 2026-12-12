@@ -3,7 +3,7 @@ title: "Sture Bergwall är död – friades från åtta mord i en av Sveriges st
 summary: "Sture Bergwall, som under namnet Thomas Quick dömdes för åtta mord han senare friades från, har avlidit 76 år gammal. Det bekräftar familjen för TT."
 section: sverige
 date: 2026-12-11T18:00:00
-featured: true
+featured: false
 sources:
   - name: "TT via Göteborgs-Posten"
     url: "https://www.gp.se/nyheter/sverige/sture-bergwall-dod.e0a63882-6400-5b15-8d47-dd1aaed6fbea"
