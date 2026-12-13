@@ -673,3 +673,21 @@
 2026-12-12 21:00 | fotboll | Sex mål på Etihad – Colwills självmål räddade poäng åt Manchester City | https://www.espn.co.uk/football/match/_/lang/en/gameId/401878742/chelsea-manchester-city
 2026-12-12 21:00 | fotboll | Barcelona körde över Málaga med 6–0 – elva poäng före Real Madrid | https://africa.espn.com/soccer/match?gameId=401882770&action=summary
 2026-12-12 21:00 | fotboll | Mållöst på Anfield – Liverpool kom inte förbi Leeds | https://www.skysports.com/football/liverpool-vs-leeds-united/report/559591
+2026-12-13 08:00 | ekonomi | Bavarian Nordic: Ny tillverkningsmetod för mpoxvaccin klarade viktig studie | https://via.ritzau.dk/pressemeddelelse/15345475/bavarian-nordic-as?publisherId=90446
+2026-12-13 08:00 | ekonomi | Japans stora företagsenkät i natt – kan bana väg för räntehöjning på fredag | https://investinglive.com/central-banks/japan-factory-mood-slips-from-5-year-high-in-reuters-tankan-a-warning-for-the-boj-survey/
+2026-12-13 08:00 | ekonomi | Kina sätter inhemsk efterfrågan först i ekonomiska planen för 2027 | https://scmp.com/economy/china-economy/article/3377607/chinas-leaders-put-focus-boosting-demand-key-economic-meeting
+2026-12-13 08:00 | ekonomi | Oracle rapporterar på måndag – AI-investeringarna och kassaflödet i fokus | https://finviz.com/news/431409/oracles-cloud-surge-faces-cash-flow-test-after-stocks-42-plunge-since-last-report
+2026-12-13 08:00 | ekonomi | Prognosmakarna: svensk tillväxt nära 3 procent i år – räntan väntas upp något 2027 | https://www.placera.se/telegram/sverige-konjunkturprognoser-sammanstallning-20261211
+2026-12-13 08:00 | ekonomi | Veckan bortom räntebeskeden: Kina-data, KI:s prognos och chipjätten Micron | https://www.nordnet.se/blogg/agenda-vecka-51
+2026-12-13 08:00 | fotboll | Serieledande Arsenal jagar första ligasegern sedan början av november | https://theanalyst.com/articles/arsenal-vs-bournemouth-prediction-premier-league-preview-12-2026
+2026-12-13 08:00 | fotboll | Schick-laddat Leverkusen gästar obesegrat Bremen i kväll | https://www.bundesliga.com/en/bundesliga/matchday/2026-2027/13/sv-werder-bremen-vs-bayer-04-leverkusen
+2026-12-13 08:00 | fotboll | Stuttgart vann mot tio man i Union – Gladbach och Frankfurt delade | https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59400/stuttgart-union-bundesliga-im-liveticker.html
+2026-12-13 08:00 | fotboll | Como vände och slog Bologna – backarna blev matchvinnare | https://www.diretta.it/partita/calcio/bologna-0M9xNN8N/como-ttyLthOA/?mid=nebCGv8U
+2026-12-13 08:00 | fotboll | Brentford vann Londonderbyt mot Fulham med 2–0 | https://www.footballwebpages.co.uk/premier-league/20261212
+2026-12-13 08:00 | fotboll | Mikey Moore gjorde två när Köln krossade Leipzig med 4–1 | https://www.zdfheute.de/sport/fussball-bundesliga/1-fc-koeln-rb-leipzig-liveticker-bundesliga-highlights-saison-2026-27-100.html
+2026-12-13 08:00 | fotboll | Newcastle avgjorde på nio minuter – Fernández-Pardo sänkte Ipswich | https://sport.sky.de/fussball/ipswich-vs-newcastle/559590
+2026-12-13 08:00 | sverige | Dataintrång hos Bokus och Akademibokhandeln – miljontals kunduppgifter åtkomna | https://www.bokusgruppen.com/media/pressmeddelanden/2026/tva-av-bokusgruppens-dotterbolag-utsatta-for-dataintrang/
+2026-12-13 08:00 | sverige | Inget avtal om EU:s utsläppshandel – Ytterell sa nej till uppluckrade krav | https://swedenherald.com/article/no-deal-in-the-emissions-battle
+2026-12-13 08:00 | sverige | Polisinsats mot telefonbedrägerier – över 30 gripna och 2 000 nummer spärrade | https://swedenherald.com/article/cheating-on-older-women-on-the-phone-30-arrested
+2026-12-13 08:00 | sverige | Dataläcka hos biljettsystem drabbar nio kulturhus – publiken varnas för bluff-sms | https://swedenherald.com/article/cultural-centers-in-sweden-affected-by-data-leak
+2026-12-13 08:00 | sverige | Ringhals 4 startar först på måndag – ny försening (uppdatering) | https://karnkraft.vattenfall.se/
