@@ -3,7 +3,7 @@ title: "Elprisstriden hårdnar – S kräver krispaket före jul, Bohlin bjuder 
 summary: "Socialdemokraterna ger regeringen en vecka att presentera åtgärder mot elpriserna. Energiminister Carl-Oskar Bohlin (M) svarar med kritik – och har bjudit in V-ledaren till ett möte på måndag."
 section: sverige
 date: 2026-12-12T13:00:00
-featured: true
+featured: false
 sources:
   - name: "Fokus"
     url: "https://www.fokus.se/politik/s-och-regeringen-i-storgral-om-elstodet/"
