@@ -1,17 +1,24 @@
 ---
-title: "Volvo Cars föll kraftigt efter vd:ns krismejl"
-summary: "Volvo Cars-aktien rasade som mest drygt 14 procent på fredagen sedan ett internt mejl från vd Håkan Samuelsson blivit känt. Försäljningen ligger klart under fjolåret och produktionen av EX60 släpar efter."
+title: "Inga nya varsel på Volvo Cars – men konsulterna ska bort"
+summary: "Måndagens personalmöte på Volvo Cars gav inga nya uppsägningsbesked. Vd Håkan Samuelsson vill däremot att bolaget helt slutar använda konsulter."
 section: ekonomi
 date: 2026-12-11T18:00:00
+updated: 2026-12-14T15:00:00
 featured: false
 sources:
+  - name: "TV4 Nyheterna"
+    url: "https://www.tv4.se/artikel/2EcAZoebhJNcQwMzFe9q7O/anstaelldas-kritik-efter-moetet-ledningen-tar-noll-eget-ansvar"
+  - name: "Affärsvärlden"
+    url: "https://www.affarsvarlden.se/artikel/inga-nya-varsel-pa-volvo-cars-slutar-anvanda-konsulter"
   - name: "Placera"
     url: "https://placera.se/nyheter/volvo-cars-rasar-efter-krismejl-fran-vd-n-2026-12-11"
 ---
-Volvo Cars-aktien föll tungt på Stockholmsbörsen på fredagen. Som mest var nedgången 14,3 procent, och vid 14.15 låg aktien ned 6,2 procent, enligt Placera. Sedan årsskiftet har aktien tappat omkring 72 procent.
+Volvo Cars lade inte något nytt varsel vid personalmötet på måndagen. Beskedet från vd Håkan Samuelsson var i stället att antalet konsulter ska ned till noll och att bolaget måste ifrågasätta alla sina inköp, rapporterar TV4.
 
-Raset kom efter att ett internt mejl från den avgående vd:n Håkan Samuelsson publicerats av GP. Där konstaterar han att oktober och november gav klart lägre försäljning än samma period i fjol och att tillverkningen av elbilen EX60 inte går i den takt som planerats. Han kallar situationen ”kritisk” och skriver att bolaget måste sluta anlita konsulter.
+Volvo Cars har omkring 2 000 konsulter och alla deras kontrakt ses nu över, enligt Affärsvärlden, som hänvisar till Dagens industri. Sparpaketet som presenterades tidigare, där 2 500 tjänster ska bort varav 2 000 i Sverige, ligger fast.
 
-Enligt mejlet har åtgärdsplanen från tredje kvartalet brutits ned i tio prioriterade områden, med kortsiktiga åtgärder för intäkter, kostnader och kassaflöde. De anställda bjuds in till ett möte på måndag.
+En anställd riktar i TV4 skarp kritik mot mötet och menar att ledningen inte tar något ansvar för läget. Enligt den anställde gav mötet inte heller några konkreta riktlinjer eller mål.
 
-Bolagets presschef säger till Di att mejlet inte innehåller något nytt i sak och att måndagens möte är ett ordinarie månadsmöte. I oktober meddelade Volvo Cars att omkring 2 500 tjänster ska bort globalt, varav 2 000 i Sverige.
+## Bakgrund: raset på fredagen
+
+Aktien föll som mest 14,3 procent på Stockholmsbörsen i fredags, sedan GP publicerat ett internt mejl från Samuelsson. Där konstaterade han att försäljningen i oktober och november var klart lägre än ett år tidigare och att produktionen av elbilen EX60 inte höll planerad takt. Han beskrev läget som ”kritisk”.
