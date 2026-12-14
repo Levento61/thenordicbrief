@@ -3,7 +3,7 @@ title: "Dataintrång hos Bokus och Akademibokhandeln – miljontals kunduppgifte
 summary: "Hackare har kommit åt omkring 2,1 miljoner e-postadresser kopplade till Bokus och runt 960 000 medlemsnummer hos Akademibokhandeln. För knappt 400 kunder har även personnummer exponerats, uppger ägaren Bokusgruppen."
 section: sverige
 date: 2026-12-13T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Bokusgruppen (pressmeddelande)"
     url: "https://www.bokusgruppen.com/media/pressmeddelanden/2026/tva-av-bokusgruppens-dotterbolag-utsatta-for-dataintrang/"
