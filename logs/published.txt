@@ -714,3 +714,21 @@
 2026-12-13 18:00 | sverige | Nya sjukdomsfall vid SSAB:s stålverksbygge – trots att arbetsplatsen är stängd | https://www.gp.se/nyheter/sverige/nya-sjukdomsfall-pa-ssab-trots-stangning.d3e5b125-dd81-5fe6-ab25-bc862df5ab58
 2026-12-13 18:00 | sverige | Västlänken tas i bruk – pendeltågen flyttar ned under jord i Göteborg | https://jarnvagar.nu/forsta-taget-i-vastlanken-sondag-morgon/
 2026-12-13 21:00 | fotboll | Bayerns första ligaförlust för säsongen – Hoffenheim vann med 3–1 | https://www.espn.com/soccer/report/_/gameId/401884707
+2026-12-14 08:00 | ekonomi | Asienbörserna steg på förmiddagen – Nikkei och Kospi upp omkring 2 procent | https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/
+2026-12-14 08:00 | ekonomi | Bitcoin undvek rekordet – nio veckors förlustsvit bruten | https://www.kucoin.com/news/flash/bitcoin-ends-9-week-losing-streak-with-2-54-weekly-gain
+2026-12-14 08:00 | ekonomi | BP säljer sin brittiska Nordsjöverksamhet till Serica för upp till 3,6 miljarder dollar | https://finance.yahoo.com/energy/articles/bp-sell-north-sea-business-020158481.html
+2026-12-14 08:00 | ekonomi | Oljan återhämtar sig något – motstridiga besked om attacker kring Hormuz | https://investinglive.com/stock-market-update/nikkei-jumps-2-on-tankan-and-chip-rebound-as-oil-shrugs-off-rival-hormuz-mine-claims/
+2026-12-14 08:00 | ekonomi | Japanska storföretagen mest optimistiska sedan 1991 – BoJ väntas höja räntan på fredag | https://www.investing.com/news/economy-news/japan-business-mood-improves-boj-tankan-shows-5084156
+2026-12-14 08:00 | fotboll | Leverkusen vann i Bremen och gick förbi Bayern – två poäng bakom Dortmund | https://www.beinsports.com/en-au/football/bundesliga/articles/werder-bremen-0-3-bayer-leverkusen-martinezs-men-go-second-with-fifth-straight-win-2026-12-13
+2026-12-14 08:00 | fotboll | Brighton upp på tredje plats – Freiburg vann stort i Mainz | https://www.espn.com/soccer/report/_/gameId/401878745
+2026-12-14 08:00 | fotboll | I kväll: Hull obesegrat hemma – tar emot skadedrabbat Tottenham | https://www.sportsmole.co.uk/football/spurs/injury-news/team-news/hull-vs-spurs-injury-suspension-list-predicted-xis_611080.html
+2026-12-14 08:00 | fotboll | Gouiri avgjorde Olympico – Marseille stärkte andraplatsen | https://www.espn.com/soccer/match/_/gameId/401876368
+2026-12-14 08:00 | fotboll | Pulisic och McTominay målskyttar när Napoli och Milan delade | https://www.acmilan.com/en/news/articles/serie-a/2026-12-13/honors-even-at-the-maradona
+2026-12-14 08:00 | fotboll | Mateta sänkte Manchester United – Pochettinos lag kvar på nedflyttningsplats | https://www.skysports.com/football/news/13622350/crystal-palace-2-1-man-utd-jean-philippe-mateta-double-condemns-pochettinos-side-to-defeat-as-palace-claim-vital-win
+2026-12-14 08:00 | fotboll | Daffara räddade straff – Parma lämnade jumboplatsen efter seger mot Fiorentina | https://www.ansalatina.com/americalatina/noticia/deportes/2026/12/13/parma-vencio-a-fiorentina_36518d1b-e093-4153-8f61-606d8b4445f8.html
+2026-12-14 08:00 | fotboll | Real Madrid krossade Osasuna – Mourinho når 100 ligasegrar snabbast i historien | https://www.realmadrid.com/en-US/news/football/first-team/reports/cronica-real-madrid-osasuna-j16-liga-13-12-2026
+2026-12-14 08:00 | fotboll | Rennes vann målfesten mot Monaco – Regragui väntas ta över | https://www.sudradio.fr/sport-rugby/sport/l1-rennes-fait-exploser-monaco
+2026-12-14 08:00 | sverige | Jämställdheten i börsbolagen har stannat av – kvinnor fortfarande i minoritet | https://www.borskollen.se/nyheter/27/jamstalldheten-i-borsbolagen-star-still-kvinnor-ar-fortfarande-i-minoritet
+2026-12-14 08:00 | sverige | Regeringen slopar indexeringen av elskatten – Bohlin öppnar för bredare skattesamtal | https://finanstid.se/energiministern-indexeringen-av-elskatt-stoppas
+2026-12-14 08:00 | sverige | Kylan släpper i veckan – plusgrader och snösörja i söder, risk för underkylt regn i norr | https://nu.se/stor-11-dygnsprognos-vadret-anda-fram-till-julafton/
+2026-12-14 08:00 | sverige | Plankor på botten kan komma från Vasa – nya fynd på förlisningsplatsen | https://www.gp.se/nyheter/sverige/nya-fynd-pa-havsbotten-dar-vasaskeppet-forliste.ad065fec-3b49-52fd-bf26-84c699cb8c5d
