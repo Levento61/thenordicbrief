@@ -3,7 +3,7 @@ title: "Regeringen slopar indexeringen av elskatten – Bohlin öppnar för bred
 summary: "Elskatten ska inte längre räknas upp automatiskt med inflationen, beskedade energiminister Carl-Oskar Bohlin (M) i SVT:s Agenda på söndagskvällen. Något datum för när förändringen ska gälla har inte angetts."
 section: sverige
 date: 2026-12-14T08:00:00
-featured: true
+featured: false
 sources:
   - name: "TT via Finanstid"
     url: "https://finanstid.se/energiministern-indexeringen-av-elskatt-stoppas"
