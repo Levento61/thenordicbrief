@@ -3,7 +3,7 @@ title: "Gul varning för ishalka – regn på kalla vägar i Götaland och södr
 summary: "SMHI varnar för plötslig ishalka under tisdagsmorgonen. Mildare luft för med sig regn som kan frysa på vägar som fortfarande är kalla."
 section: sverige
 date: 2026-12-15T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Södermanlands Nyheter"
     url: "https://www.sn.se/nyheter/sormland/artikel/smhi-utfardar-gul-varning-for-plotslig-ishalka/rexgd35l"
