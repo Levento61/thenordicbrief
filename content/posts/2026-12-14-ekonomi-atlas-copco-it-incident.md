@@ -3,7 +3,7 @@ title: "Atlas Copco drabbat av it-incident – kopplade ner internetbaserade sys
 summary: "Industrikoncernen Atlas Copco har upptäckt en pågående cybersäkerhetsincident och tillfälligt stängt av applikationer som är kopplade mot internet. Bolaget har informerat berörda myndigheter."
 section: ekonomi
 date: 2026-12-14T13:00:00
-featured: true
+featured: false
 sources:
   - name: "Atlas Copco (pressmeddelande)"
     url: "https://www.atlascopcogroup.com/en/media/press-releases/2026/20261214-cyber"
