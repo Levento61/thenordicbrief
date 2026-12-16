@@ -3,7 +3,7 @@ title: "Riksbanken håller räntan på 2 procent – nästa höjning kan dröja"
 summary: "Styrräntan lämnas oförändrad. Riksbanken räknar fortfarande med en höjning någon gång under 2027, men bedömer nu att den i början av året blivit något mindre sannolik."
 section: ekonomi
 date: 2026-12-16T15:00:00
-featured: true
+featured: false
 sources:
   - name: "TT via The Local"
     url: "https://www.thelocal.se/20261216/swedens-riksbank-leaves-interest-rate-unchanged-at-2-percent"
