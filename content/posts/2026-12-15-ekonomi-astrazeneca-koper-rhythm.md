@@ -3,7 +3,7 @@ title: "Astra Zeneca köper Rhythm för upp till 11,2 miljarder dollar"
 summary: "Läkemedelsjätten bekräftade på tisdagen att man köper det amerikanska bolaget Rhythm Pharmaceuticals, som utvecklar behandlingar mot sällsynta former av fetma."
 section: ekonomi
 date: 2026-12-15T13:00:00
-featured: true
+featured: false
 sources:
   - name: "AstraZeneca (pressmeddelande)"
     url: "https://www.astrazeneca.com/media-centre/press-releases/2026/astrazeneca-to-acquire-rhythm-pharmaceuticals.html"
