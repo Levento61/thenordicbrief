@@ -798,3 +798,24 @@
 2026-12-16 18:00 | sverige | Ny varning för plötslig ishalka i Värmland, Dalarna och Gävleborg i natt | https://www.tv4.se/just-nu
 2026-12-16 18:00 | sverige | Kristersson: långt gångna planer på att betala ut flaskhalsavgifterna | https://www.tv4.se/just-nu
 2026-12-16 18:00 | sverige | Hårt tryck på Sahlgrenskas akut – influensa och covid får sjukhuset att vädja till patienter | https://www.tv4.se/just-nu
+2026-12-17 08:00 | ekonomi | Bank of England väntas höja räntan till 4,25 procent | https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week
+2026-12-17 08:00 | ekonomi | Chipaktier lyfte Asien – Nikkei upp nästan 3 procent | https://www.wftv.com/news/business/asian-shares-advance/CGKXT5PETY2M3BLLBBQKPR2F54/
+2026-12-17 08:00 | ekonomi | Chipbolagen lyfte Wall Street – bästa dagen på flera veckor | https://www.947qdr.com/2026/12/16/the-closing-bell-wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/
+2026-12-17 08:00 | ekonomi | ECB väntas höja räntan för tredje gången i år | https://global.morningstar.com/en-eu/economy/ecb-rate-decision-what-expect-dec-17
+2026-12-17 08:00 | ekonomi | Kronan föll till svagaste nivån sedan februari 2025 efter Riksbanken | https://www.marketmate.se/stockholmsborsen-foll-riksbanken-absolent-wall-street/
+2026-12-17 08:00 | ekonomi | Norges Bank lämnar räntebesked i dag – väntas ligga kvar på 4,5 procent | https://www.norges-bank.no/en/news-events/calendar/policy-rate-decisions/26-12-17/
+2026-12-17 08:00 | ekonomi | Oljepriset studsade upp – Brent nära 88 dollar | https://www.947qdr.com/2026/12/16/the-closing-bell-wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way/
+2026-12-17 08:00 | ekonomi | Räntetorsdag: tre centralbanker på en dag – här är tiderna | https://www.babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14
+2026-12-17 08:00 | fotboll | Arnau Ortiz gjorde fyra mål när Atlético gick vidare i Copa del Rey | https://www.infobae.com/america/agencias/2026/12/16/cronica-del-arosa-atletico-de-madrid-0-5/
+2026-12-17 08:00 | fotboll | De Gea räddade två straffar – Fiorentina slog ut Napoli efter bråk och två utvisningar | https://football-italia.net/coppa-italia-napoli-1-1-fiorentina-4-5-pens/
+2026-12-17 08:00 | fotboll | Häcken utslaget ur Champions League efter förlust mot Lyon – Blackstenius målskytt för Arsenal | https://www.uefa.com/womenschampionsleague/news/02ac-2252d8ef3661-bf5d35ab527f-1000--uefa-women-s-champions-league-matchday-6-round-up-bayern-/
+2026-12-17 08:00 | fotboll | I kväll: Everton gästar Arsenal-sänkarna Fleetwood – sedan lottas semifinalerna | https://dave.sport/news/everton-trophy-drought-fleetwood-carabao-cup/
+2026-12-17 08:00 | fotboll | I kväll: Mjällby jagar slutspelsplats i Bergamo | https://bollsvenskan.se/brannstrom-infor-historiskt-atalanta-mote-utan-att-vara-feg-behover-du-vara-valdigt-smart/
+2026-12-17 08:00 | fotboll | Muñoz tvåmålsskytt när Liverpool tog sig till semifinal i ligacupen | https://www.skysports.com/football/news/13624413/liverpool-4-2-bournemouth-victor-munoz-scores-two-to-send-reds-through-in-carabao-cup-quarter-final
+2026-12-17 08:00 | fotboll | Osasuna utslaget av Rayo Majadahonda – Valencia räddades sent av Hugo Duro | https://www.osasuna.es/cronica-rayomajadahondaosasuna-copadelrey
+2026-12-17 08:00 | fotboll | Timbers långskott tog Crystal Palace till semifinal – svensk målvakt i Sunderlands mål | https://www.espn.co.uk/football/report/_/gameId/401932163
+2026-12-17 08:00 | sverige | Dataintrång drabbar omkring 200 000 Coopkunder | https://www.svt.se/nyheter/inrikes/200-000-coopkunder-drabbade-av-dataintrang
+2026-12-17 08:00 | sverige | Frystorkad beredskapsmat lagras i norra Sverige | https://www.svt.se/nyheter/inrikes/tacogryta-och-bolognese-frystorkade-maten-ska-undsatta-sverige
+2026-12-17 08:00 | sverige | Influensa och covid pressar vården – Kungälvs sjukhus i stabsläge, epidemiläge i Uppsala | https://www.svt.se/nyheter/inrikes/influensa-och-covid-okar-tva-sjukhus-i-stabslage
+2026-12-17 08:00 | sverige | S öppnar för att rösta på SD-förslag – men står fast vid nej till samarbete | https://www.gp.se/nyheter/sverige/s-besked-kan-rosta-pa-forslag-fran-sd.35b68e1f-0ef7-5811-9d5b-d146dc0f1a23
+2026-12-17 08:00 | sverige | Sex av åtta riksdagspartier vill sänka elskatten – Bohlin öppnar för samtal | https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen
