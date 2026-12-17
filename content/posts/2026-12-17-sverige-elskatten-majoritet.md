@@ -3,7 +3,7 @@ title: "Sex av åtta riksdagspartier vill sänka elskatten – Bohlin öppnar f�
 summary: "En majoritet i riksdagen vill sänka skatten på el, visar en enkät från SVT. Energiminister Carl-Oskar Bohlin (M) säger att han är öppen för att diskutera saken med övriga partier."
 section: sverige
 date: 2026-12-17T08:00:00
-featured: true
+featured: false
 sources:
   - name: "SVT Nyheter"
     url: "https://www.svt.se/nyheter/inrikes/majoritet-i-riksdagen-vill-sanka-elskatten-sd-vill-ga-hela-vagen"

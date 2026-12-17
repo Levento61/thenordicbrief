@@ -1,27 +1,26 @@
 ---
-title: "Bank of England väntas höja räntan till 4,25 procent"
-summary: "Den brittiska centralbanken lämnar räntebesked klockan 13.00 svensk tid. Flera storbanker har på kort tid bytt fot och tror nu på en höjning."
+title: "Bank of England överraskar och lämnar räntan på 4 procent"
+summary: "Marknaden hade väntat sig en höjning, men den brittiska centralbanken röstade med minsta möjliga marginal för att ligga still."
 section: ekonomi
 date: 2026-12-17T08:00:00
+updated: 2026-12-17T15:00:00
 featured: false
 sources:
-  - name: "Morningstar"
-    url: "https://global.morningstar.com/en-gb/economy/will-bank-england-raise-interest-rates-425-this-week"
-  - name: "Khaleej Times"
-    url: "https://www.khaleejtimes.com/business/goldman-sachs-expects-boe-to-hike-rates-this-week-hold-likely-in-2027-2"
-  - name: "BabyPips"
-    url: "https://www.babypips.com/news/headline-boe-ecb-boj-decide-three-hikes-fed-edge-2026-12-14"
-  - name: "Accountancy Today"
-    url: "https://www.accountancytoday.co.uk/2026/12/16/uk-inflation-holds-steady-at-3-6-as-falling-fuel-offsets-food-rises/"
-  - name: "BNN Bloomberg (AP)"
-    url: "https://www.bnnbloomberg.ca/markets/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-street/"
+  - name: "Bank of England"
+    url: "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026"
+  - name: "Euronews"
+    url: "https://www.euronews.com/2026/12/17/the-bank-of-england-holds-4-interest-rate-in-surprise-move"
+  - name: "StockAnalysis"
+    url: "https://stockanalysis.com/news/bank-of-england-holds-rates-december-2026/"
+  - name: "MoneyWeek"
+    url: "https://moneyweek.com/economy/news/live/bank-of-england-interest-rates"
 ---
-Bank of England väntas i dag höja styrräntan med 0,25 procentenheter, från 4,00 till 4,25 procent. Beskedet kommer klockan 13.00 svensk tid, drygt en timme före ECB:s.
+Bank of England lämnade på torsdagen styrräntan oförändrad på 4 procent. Det kom som en överraskning: marknaden och många ekonomer hade räknat med en höjning till 4,25 procent.
 
-En höjning vore den andra i rad. I november höjde banken räntan för första gången på mer än tre år.
+Omröstningen slutade 5–4. Fyra av de nio ledamöterna i räntekommittén ville höja direkt. Centralbankschefen Andrew Bailey hörde till majoriteten och ansåg att underlaget inte räckte för en andra höjning i rad.
 
-Under veckan har flera storbanker ändrat sin prognos. Goldman Sachs, som tidigare räknade med oförändrad ränta, tror nu på en höjning, liksom Standard Chartered och UBS. Marknadens prissättning pekade inför mötet på en klar övervikt för en höjning, men uppgifterna om sannolikheten varierar mellan källorna – från omkring 74 procent enligt LSEG-data till nära 86 procent enligt Morningstar.
+Banken ser hittills begränsade tecken på att energiprischocken sprider sig vidare i ekonomin, men utesluter inte en ny höjning redan i februari.
 
-Inflationen i Storbritannien låg kvar på 3,6 procent i november, enligt siffrorna som publicerades i går. Bank of England räknade i sin novemberprognos med att inflationen ska stiga till runt 5 procent innan den vänder ned under andra halvåret.
+Inflationen i Storbritannien var 3,6 procent i november. Bank of England räknar nu med att den stiger till omkring 4 procent i mitten av nästa år, en lägre topp än banken förutsåg i november.
 
-Goldman Sachs bedömer att banken därefter blir kvar på samma nivå under 2027.
+Nästa räntebesked lämnas den 4 februari 2027.
