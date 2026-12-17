@@ -1,17 +1,18 @@
 ---
-title: "Norges Bank lämnar räntebesked i dag – väntas ligga kvar på 4,5 procent"
-summary: "Den norska centralbanken presenterar räntebeslut och ny penningpolitisk rapport klockan 10. Fokus ligger på om räntebanan pekar mot en höjning i vår."
+title: "Norges Bank lämnar styrräntan på 4,5 procent"
+summary: "Den norska centralbanken höll räntan oförändrad vid årets sista möte, men varnar för att inflationen kan ligga kvar på en hög nivå längre än väntat."
 section: ekonomi
 date: 2026-12-17T08:00:00
+updated: 2026-12-17T10:30:00
 featured: false
 sources:
-  - name: "Norges Bank"
-    url: "https://www.norges-bank.no/en/news-events/calendar/policy-rate-decisions/26-12-17/"
-  - name: "Tradingpedia"
-    url: "https://www.tradingpedia.com/2026/12/11/norges-bank-seen-leaning-toward-higher-early-2027-path/"
+  - name: "Sunnmørsposten (NTB)"
+    url: "https://www.smp.no/nyheter/n/6Pko98/norges-bank-holder-styringsrenten-uendret-paa-4-5-prosent"
+  - name: "Romsdals Budstikke (NTB)"
+    url: "https://www.rbnett.no/nyheter/norgeogverden/n/lMz43e/norges-bank-holder-styringsrenten-uendret-paa-4-5-prosent"
 ---
-Även Norges Bank har räntemöte i dag. Beslutet offentliggörs klockan 10.00 tillsammans med en ny penningpolitisk rapport, och centralbanken håller presskonferens 10.30.
+Norges Bank meddelade på torsdagsförmiddagen att styrräntan ligger kvar på 4,5 procent. Beskedet var väntat av experterna. Även vid förra mötet i november lämnades räntan orörd, efter att den höjts i september för andra gången i år.
 
-Styrräntan ligger på 4,5 procent. Nordeas ekonom Kjetil Olsen räknar med att den lämnas oförändrad, men att den nya räntebanan signalerar ungefär 50 procents sannolikhet för en höjning under första kvartalet 2027, troligast i mars. Det vore något högre än vad banken signalerade i september.
+Centralbanken pekar på att inflationen har legat över målet i flera år och att företagens snabbt stigande kostnader troligen håller uppe prisökningarna framöver. Ny information kan dessutom tyda på att inflationen förblir hög något längre än banken tidigare räknat med.
 
-Skälet är bland annat att kärninflationen i Norge steg till 3,0 procent i november, 0,2 procentenheter över Norges Banks egen prognos. Dessutom väntas elpriserna bli högre nästa år än tidigare antaget. Olsen påpekar samtidigt att det rör sig om en enskild månadssiffra och att arbetslösheten blivit marginellt lägre än väntat.
+Samtidigt har ekonomin gradvis svalnat, och Norges Bank vill inte bromsa den mer än nödvändigt. Banken väntar sig att inflationen ska vara nere vid målet på 2 procent först 2029.
