@@ -3,7 +3,7 @@ title: "Kristersson: långt gångna planer på att betala ut flaskhalsavgifterna
 summary: "Statsminister Ulf Kristersson säger att regeringen förbereder en utbetalning av flaskhalsavgifterna till hushåll och företag. Regeringen räknar med klarhet om hur pengarna får användas i mitten av januari."
 section: sverige
 date: 2026-12-16T18:00:00
-featured: true
+featured: false
 sources:
   - name: "TV4 Nyheterna (TT)"
     url: "https://www.tv4.se/just-nu"
