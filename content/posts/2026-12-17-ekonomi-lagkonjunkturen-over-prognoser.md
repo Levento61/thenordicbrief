@@ -3,7 +3,7 @@ title: "Lågkonjunkturen är över, enligt regeringen och Konjunkturinstitutet"
 summary: "Båda väntar sig att BNP växer med 3 procent i år. Men arbetslösheten sjunker långsammare än regeringen tidigare räknat med."
 section: ekonomi
 date: 2026-12-17T15:00:00
-featured: true
+featured: false
 sources:
   - name: "Konjunkturinstitutet"
     url: "https://www.konj.se/publikationer/konjunkturlaget/2026-12-17-lagkonjunkturen-ar-over/"
