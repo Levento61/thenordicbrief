@@ -3,7 +3,7 @@ title: "De flesta pensionärer får mer i plånboken nästa år"
 summary: "Pensionsmyndigheten räknar med att de flesta pensionärer får mellan 110 och 670 kronor mer per månad efter skatt 2027."
 section: sverige
 date: 2026-12-18T13:00:00
-featured: true
+featured: false
 sources:
   - name: "TV4 Nyheterna/TT"
     url: "https://www.tv4.se/artikel/tt-261218-pension1-a7b49ab3/sa-mycket-hojs-din-pension-nasta-ar"
