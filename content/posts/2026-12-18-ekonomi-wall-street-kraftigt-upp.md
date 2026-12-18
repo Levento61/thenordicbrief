@@ -3,7 +3,7 @@ title: "Wall Street rusade – S&P 500 upp 3,2 procent och Dow över 1 000 punkt
 summary: "AI-aktierna fortsatte att lyfta New York-börsen på torsdagen. Nasdaq steg 4,1 procent och Nvidia nästan 12 procent."
 section: ekonomi
 date: 2026-12-18T08:00:00
-featured: true
+featured: false
 sources:
   - name: "AP (via Rock FM Triangle)"
     url: "https://www.rockfmtriangle.com/2026/12/17/the-closing-bell-sp-500-soars-3-2-and-the-dow-jumps-more-than-1000-points-after-ai-stocks-keep-rallying/"
