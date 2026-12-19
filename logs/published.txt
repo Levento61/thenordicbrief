@@ -886,3 +886,22 @@
 2026-12-18 18:00 | ekonomi | Bankerna lyfte Stockholmsbörsen på fredagen | https://www.placera.se/nyheter/swedbank-i-topp-pa-gron-bors-2026-12-18
 2026-12-18 18:00 | ekonomi | Wall Street upp på häxdag – Micron föll tungt | https://borsvarlden.com/artiklar/micron-faller-pa-annars-positiv-wall-street-sp-500-index-okar-06-procent
 2026-12-18 18:00 | ekonomi | Guldet faller när dollarn stärks – bitcoin under 45 000 | https://www.swissinfo.ch/eng/us-stocks-waver-as-micron-dents-ai-optimism:-markets-wrap/92564074
+2026-12-19 08:00 | sverige | Caia Cosmetics varnar kunder efter dataläcka hos underleverantör | https://www.tv4.se/just-nu/3Mdak6Do2hIASEaD7t07FG/smhi-varnar-for-plotslig-ishalka
+2026-12-19 08:00 | sverige | Amazon larmade tullen – man i Eslöv döms till fyra års fängelse för rörbomber | https://www.tv4.se/just-nu/3Mdak6Do2hIASEaD7t07FG/smhi-varnar-for-plotslig-ishalka
+2026-12-19 08:00 | sverige | Gul varning för ishalka längs Norrlandskusten under lördagen | https://www.tv4.se/just-nu/3Mdak6Do2hIASEaD7t07FG/smhi-varnar-for-plotslig-ishalka
+2026-12-19 08:00 | sverige | Tidigare barnmorska döms för hemförlossningar trots Ivo-förbud | https://www.epochtimes.se/tidigare-barnmorska-doms-for-hemforlossning
+2026-12-19 08:00 | fotboll | Bayern bröt den tunga sviten – slog Werder Bremen med 2–0 | https://www.espn.com/soccer/report/_/gameId/401884700
+2026-12-19 08:00 | fotboll | Angers utslaget av fjärdedivisionslag i franska cupen – även Toulouse ute | https://sports.yahoo.com/soccer/articles/ligue-1s-angers-dumped-french-232617419.html
+2026-12-19 08:00 | fotboll | I kväll: Dortmund försvarar serieledningen i Leipzig – besked om Svensson på matchdagen | https://www.ligainsider.de/daniel-svensson_38304/bvb-kader-entscheidung-bei-svensson-noch-offen-422347/
+2026-12-19 08:00 | fotboll | I kväll: Roma tar emot pressat Juventus – utan avstängde Gasperini | https://www.goal.com/it/notizie/roma-juventus-orario-streaming-e-probabili-formazioni-gasperini-squalificato-yildiz-in-dubbio/bltd8e8e62e252cd24d
+2026-12-19 08:00 | fotboll | Barella tvåmålsskytt när Inter vann med 5–1 i Lecce | https://www.ansa.it/sito/notizie/sport/calcio/2026/12/18/manita-in-faccia-al-lecce-linter-continua-la-rincorsa-alla-lazio_6d239ba1-9ee6-4f88-8a8b-6e7e6c28ef2d.html
+2026-12-19 08:00 | fotboll | I kväll: Serieledande Barcelona avslutar året mot Real Sociedad | https://www.vavel.com/es/futbol/2026/12/18/fc-barcelona/1284416-flick-declara-antes-del-fc-barcelona-real-sociedad.html
+2026-12-19 08:00 | fotboll | Lazio krossade Frosinone med 6–2 – fortsatt obesegrat i toppen | https://www.infooggi.it/articolo/lazio-travolgente-al-stirpe-6-2-al-frosinone-nella-16esima-di-serie-a/159582
+2026-12-19 08:00 | fotboll | Lördag i Premier League: City möter Hull – Isak-frågetecken inför Liverpool–Tottenham | https://sportnewsafrica.com/en/news/premier-league-fixtures-weekend-schedule-and-kick-off-times-19-21-december-2026/
+2026-12-19 08:00 | ekonomi | Bitcoin över 47 000 dollar – återhämtning inför helgen | https://cryptonews.net/news/bitcoin/33922722/
+2026-12-19 08:00 | ekonomi | Carnival slog rekord och höjer utdelningen – aktien steg 6,5 procent | https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/a20264qearningsrelease8-k.htm
+2026-12-19 08:00 | ekonomi | Dollarn steg för åttonde veckan i rad – yenen tappade efter BoJ-höjningen | https://global-view.com/week-in-review-chip-stock-comeback/
+2026-12-19 08:00 | ekonomi | Oljan steg över 6 procent på veckan – guldet föll för andra veckan | https://www.nationthailand.com/news/world/40074805
+2026-12-19 08:00 | ekonomi | Stockholmsbörsen slutade veckan nästan oförändrad | https://www.ad-hoc-news.de/boerse/news/marktberichte/omxs30-closes-1-14-prozent-higher-at-3-282-43-on-friday/70687304
+2026-12-19 08:00 | ekonomi | Verisure bekräftar budförslag från CVC | https://www.inderes.fi/en/releases/verisure-plc-response-to-media-speculation
+2026-12-19 08:00 | ekonomi | Wall Street avslutade veckan starkt – Nasdaq upp 5,5 procent | https://whbl.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/
