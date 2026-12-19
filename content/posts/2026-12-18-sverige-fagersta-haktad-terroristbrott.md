@@ -3,7 +3,7 @@ title: "Misstänkt för skoldådet i Fagersta häktad för terroristbrott"
 summary: "Den 18-åring som misstänks för attacken mot Brinellskolan i Fagersta i augusti har häktats även misstänkt för terroristbrott. En 16-åring som misstänks för medhjälp häktades på samma grund."
 section: sverige
 date: 2026-12-18T18:00:00
-featured: true
+featured: false
 sources:
   - name: "Göteborgs-Posten (TT)"
     url: "https://www.gp.se/nyheter/sverige/fagerstadadet-haktad-for-terroristbrott.27502b25-a37a-5fc0-94c4-72b996b8544d"
