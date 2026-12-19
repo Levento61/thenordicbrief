@@ -1,24 +1,22 @@
 ---
-title: "I kväll: Dortmund jagar serieledningen i Leipzig – Svensson-besked dröjer"
-summary: "Leverkusen gick förbi Dortmund i tabellen på eftermiddagen. Med seger mot RB Leipzig, avspark 18.30, tar Dortmund tillbaka förstaplatsen. Daniel Svensson reste med truppen."
+title: "Leipzig slog tiomanna-Dortmund med 2–0 – Leverkusen tar över serieledningen"
+summary: "Christopher Nkunku gjorde båda målen när RB Leipzig vann hemma mot Dortmund. Två Dortmund-spelare blev utvisade och Bayer Leverkusen går om i toppen."
 section: fotboll
 date: 2026-12-19T08:00:00
-updated: 2026-12-19T18:00:00
+updated: 2026-12-19T21:00:00
 featured: false
 sources:
+  - name: "Sportschau"
+    url: "https://www.sportschau.de/fussball/bundesliga/leipzig-spielt-mit-harmlosem-bvb-katz-und-maus,spielbericht-rb-leipzig-borussia-dortmund-116.html"
   - name: "t-online"
-    url: "https://www.t-online.de/sport/fussball/bundesliga/id_101585696/bundesliga-leverkusen-nach-sieg-gegen-frankfurt-an-der-spitze.html"
-  - name: "Fussballdaten"
-    url: "https://www.fussballdaten.de/news/bvb-kader-gegen-leipzig-kovac-trifft-ungewoehnliche-entscheidung/"
-  - name: "Ligainsider"
-    url: "https://www.ligainsider.de/daniel-svensson_38304/bvb-kader-entscheidung-bei-svensson-noch-offen-422347/"
-  - name: "ESPN"
-    url: "https://www.espn.com/soccer/report/_/gameId/401884700"
+    url: "https://www.t-online.de/sport/fussball/bundesliga/id_101585778/bvb-niederlage-gegen-leipzig-und-zwei-stars-fliegen-vom-platz.html"
+  - name: "AD HOC NEWS (dpa)"
+    url: "https://www.ad-hoc-news.de/politik/rb-leipzig-schlaegt-dortmund-2-0-und-verdraengt-den-bvb-von-platz-eins/70690309"
 ---
-Borussia Dortmund avslutar Bundesligaåret borta mot RB Leipzig i kväll. Avspark är 18.30 svensk tid.
+RB Leipzig vann lördagskvällens Bundesligamatch hemma mot Borussia Dortmund med 2–0. Christopher Nkunku gjorde båda målen, det första efter tio minuter och det andra i matchens slutskede.
 
-Inför matchen har Dortmund tappat förstaplatsen. Bayern München vann med 2–0 mot Werder Bremen på fredagen och ligger en poäng bakom, och på lördagseftermiddagen gick Bayer Leverkusen upp i topp efter 4–1 mot Eintracht Frankfurt. Med en seger i Leipzig tar Niko Kovačs lag tillbaka serieledningen inför juluppehållet.
+Dortmund spelade större delen av matchen med färre spelare. Waldemar Anton visades ut med rött kort efter drygt en halvtimme, sedan domaren granskat en armbågskontakt mot en Leipzig-spelare i VAR. Sportschau kallade utvisningen hård. Strax före slutet fick även Julian Ryerson sitt andra gula kort, för handsspel.
 
-Svenske Daniel Svensson är fortfarande ett frågetecken. Han har missat de tre senaste matcherna med en blåmärkt höft, men reste med truppen till Leipzig. Kovač tog med 21 spelare i stället för de vanliga 20 just på grund av osäkerheten kring svensken, och beslutet om han kan spela skulle fattas först på matchdagen. Marcel Sabitzer är tillbaka efter en infektion.
+Resultatet innebär att Dortmund förlorar förstaplatsen till Bayer Leverkusen, som vann med 4–1 mot Eintracht Frankfurt. Leverkusen leder med 31 poäng mot Dortmunds 30, enligt dpa.
 
-Dortmund saknar däremot flera spelare: Felix Nmecha är avstängd efter gula kort, målvakten Gregor Kobel har opererats i knät och Emre Can är långtidsskadad med en korsbandsskada.
+*Frågan om Daniel Svensson spelade besvaras inte av de källor vi granskat.*
