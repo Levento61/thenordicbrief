@@ -4,7 +4,7 @@ summary: "Cody Gakpo gjorde båda Liverpools mål när Tottenham besegrades med 
 section: fotboll
 date: 2026-12-19T08:00:00
 updated: 2026-12-20T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Liverpool FC"
     url: "https://www.liverpoolfc.com/news/liverpool-2-1-tottenham-hotspur-match-report-premier-league"
