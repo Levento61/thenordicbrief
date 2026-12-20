@@ -3,7 +3,7 @@ title: "Verisure bekräftar budförslag från CVC"
 summary: "Larmbolaget Verisure har fått ett icke-bindande förslag om uppköp från riskkapitalbolaget CVC och för samtal med det. Aktien handelsstoppades på fredagen."
 section: ekonomi
 date: 2026-12-19T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Verisure (pressmeddelande via Inderes)"
     url: "https://www.inderes.fi/en/releases/verisure-plc-response-to-media-speculation"

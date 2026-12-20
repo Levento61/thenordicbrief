@@ -1,19 +1,22 @@
 ---
-title: "Trafikkaos vid Tierp Arena – utomhusmatchen Brynäs–Färjestad sköts upp"
-summary: "Kilometerlånga köer bildades när närmare 20 000 åskådare skulle ta sig till SHL:s första utomhusmatch sedan 2013. Polisen beskrev läget som extremt ansträngt och nedsläppet flyttades en kvart."
+title: "Brynäs vann utomhusmatchen i Tierp – trafikkaoset fick fans att vända hem"
+summary: "Brynäs slog Färjestad med 4–2 inför 17 890 åskådare på Tierp Arena. Långa bilköer försenade starten och en del supportrar gav upp innan de kom fram."
 section: sverige
 date: 2026-12-19T18:00:00
+updated: 2026-12-20T08:00:00
 featured: false
 sources:
-  - name: "UNT"
-    url: "https://www.unt.se/nyheter/tierp/artikel/trafikkaos-skjuter-fram-brynas-farjestad-pa-tierp-arena/rgoyp8pj"
-  - name: "Hockeynews"
-    url: "https://hockeynews.se/nyheter/utematchen-flyttas-fram-kaos-pa-parkeringen"
+  - name: "GP/TT"
+    url: "https://www.gp.se/sport/trots-trafikkaoset-17890-sag-utomhusmatchen.e7b5cc45-812d-55cb-9b63-1c024c371495"
+  - name: "Tvmatchen"
+    url: "https://www.tvmatchen.nu/sport/ishockey/winter-classic-2026-resultat-publik/"
   - name: "TV4 Nyheterna"
-    url: "https://www.tv4.se/just-nu/4Hty7TqXQHHAW8UvAsICOJ/tagstopp-efter-olycka-ingen-prognos"
+    url: "https://www.tv4.se/just-nu/7ilERdpn80NoOoeBh68CuV/langa-koer-till-hockeymatch-extremt-anstrangt"
 ---
-Lördagens utomhusmatch i SHL mellan Brynäs och Färjestad på Tierp Arena i norra Uppland fick en kaotisk upptakt. Trafiken till arenan stod i princip still under eftermiddagen och köerna sträckte sig flera kilometer.
+SHL:s första utomhusmatch sedan 2013 slutade med seger för Brynäs, som besegrade Färjestad med 4–2 på Tierp Arena i norra Uppland på lördagen. Anton Rödin gav Gävlelaget ledningen i första perioden och Christian Djoos ökade till 2–0 strax före andra pausen. Publiksiffran landade på 17 890.
 
-Polisen beskrev på sin webbplats trafikläget som "extremt ansträngt". Enligt TV4 hade en del besökare lämnat sina bilar, och vissa fordon stod parkerade på vägen – något polisen varnade för kunde bli livsfarligt, bland annat för räddningstjänsten. Enligt Hockeynews klev en del supportrar som kommit med buss av och gick sista biten längs vägen.
+Vägen dit var dock besvärlig för många. Trafiken till arenan stod i princip still under eftermiddagen, och polisen beskrev läget som "extremt ansträngt". Vissa bilister lämnade sina fordon på vägen, något polisen varnade kunde bli livsfarligt. Nedsläppet flyttades från 15.15 till 15.30.
 
-Närmare 20 000 åskådare väntades till arenan. Matchen, som är den första utomhusmatchen i SHL sedan 2013, skulle ha startat 15.15 men sköts upp till 15.30. Enligt uppgifter i Gefle Dagblad, som Hockeynews återger, skulle matchen starta på den nya tiden oavsett hur många som hunnit fram, eftersom tv-sändningen inte kunde flyttas.
+Mälartåg hade satt in sex extra avgångar i vardera riktning mellan Uppsala och Gävle, men bilköerna gjorde det svårt för pendelbussarna att ta sig sista biten fram. Enligt Sportbladet, som Tvmatchen hänvisar till, gav en del supportrar som väntat vid Tierps station till slut upp och åkte hem.
+
+Evenemanget hade redan innan kritiserats av två av Brynäs supportergrupper, som bojkottade matchen bland annat på grund av biljettpriserna och att den spelades utanför Gävle. Tidigare under dagen vann Färjestad damernas SDHL-möte med 5–4 efter förlängning.
