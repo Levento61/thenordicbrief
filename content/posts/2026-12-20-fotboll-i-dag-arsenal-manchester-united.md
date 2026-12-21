@@ -4,7 +4,7 @@ summary: "Arsenal vann en målrik match mot Manchester United på Emirates. Brun
 section: fotboll
 date: 2026-12-20T08:00:00
 updated: 2026-12-21T08:00:00
-featured: true
+featured: false
 sources:
   - name: "Fox Sports (matchfakta)"
     url: "https://www.foxsports.com/soccer/premier-league-arsenal-vs-manchester-utd-dec-20-2026-game-boxscore-891216"
