@@ -1,19 +1,20 @@
 ---
-title: "I kväll: Jumbon Gladbach gästar Schalke i bottenmötet"
-summary: "Jumbon Borussia Mönchengladbach möter Schalke, som ligger på kvalplats, i Bundesliga på söndagskvällen. Avspark 19.30."
+title: "Ayhans nick i sista sekunden gav Schalke segern i bottenmötet"
+summary: "Schalke slog Mönchengladbach med 2–1 sedan Mertcan Ayhan nickat in segermålet på tilläggstid. Gladbach ligger kvar sist, nu sju poäng bakom Schalke."
 section: fotboll
 date: 2026-12-20T13:00:00
+updated: 2026-12-21T08:00:00
 featured: false
 sources:
+  - name: "Fussballdaten"
+    url: "https://www.fussballdaten.de/news/last-minute-wahnsinn-schalke-bezwingt-gladbach-kellerduell/"
   - name: "t-online"
-    url: "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59406/schalke-gladbach-bundesliga-im-liveticker.html"
-  - name: "Volksstimme"
-    url: "https://www.volksstimme.de/panorama/hoffnung-oder-tristesse-gladbach-vor-nrw-kracher-am-abgrund-4376434"
+    url: "https://www.t-online.de/sport/fussball/bundesliga/id_101586636/bundesliga-schalke-04-siegt-in-letzter-sekunde-krimi-gegen-gladbach.html"
 ---
-I kväll spelas ett rent bottenmöte i Bundesligas 14:e omgång på Veltins-Arena i Gelsenkirchen, där Schalke tar emot Borussia Mönchengladbach. Avspark är 19.30 och Benjamin Brand är domare.
+Schalke vann söndagskvällens bottenmöte mot Borussia Mönchengladbach med 2–1 på Veltins-Arena – avgjort i matchens sista sekunder.
 
-Inför matchen ligger Gladbach sist i tabellen med sex poäng på 13 matcher – en seger, tre oavgjorda och nio förluster. Schalke är 16:e, på kvalplats, med tio poäng, även de efter 13 matcher.
+Hwang Hee-chan gav hemmalaget ledningen efter en halvtimme och bröt därmed en lång torka: Schalke hade inte gjort mål på hemmaplan på 569 minuter. Fem minuter in i andra halvlek kvitterade Tim Kleindienst för Gladbach efter passning från Robin Hack.
 
-Insatserna är tydliga för gästerna. En förlust skulle enligt Volksstimme innebära sju poäng upp till kvalplatsen, medan en seger skulle föra Gladbach till en poäng från Schalke.
+När matchen såg ut att sluta oavgjort nickade mittbacken Mertcan Ayhan in 2–1 på en hörna från Adil Aouchiche på tilläggstid.
 
-Gladbachs tränare Alexander Blessin kan få använda Tim Kleindienst från start. Anfallaren har på grund av skador spelat mycket lite under ungefär ett och ett halvt år och har på senare tid hoppat in, men Blessin bedömer att han nu orkar 60–70 minuter. Schalke tränas av Miron Muslic.
+Det var Schalkes andra raka seger i Bundesliga. Laget har nu lika många poäng som Paderborn på 15:e plats. Jumbon Gladbach ligger sju poäng efter Schalke.

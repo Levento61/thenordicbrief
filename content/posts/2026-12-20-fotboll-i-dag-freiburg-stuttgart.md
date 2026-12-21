@@ -1,19 +1,22 @@
 ---
-title: "I dag: Fyran Freiburg tar emot Stuttgart i Bundesliga"
-summary: "Bundesligas omgång 14 avslutas med tre matcher. Fyran Freiburg tar emot Stuttgart, och i kväll möts Schalke och Mönchengladbach."
+title: "Goto avgjorde på tilläggstid – Freiburg slog Stuttgart i derbyt"
+summary: "Freiburg vann Baden-Württemberg-derbyt mot Stuttgart med 2–1 sedan Keisuke Goto nickat in segermålet i slutsekunderna. Stuttgart slutade matchen med tio man."
 section: fotboll
 date: 2026-12-20T08:00:00
+updated: 2026-12-21T08:00:00
 featured: false
 sources:
-  - name: "Hessenschau"
-    url: "https://www.hessenschau.de/sport/ergebnisse-tabellen/fussball-1bl100~_matchday-14.html"
-  - name: "t-online"
-    url: "https://www.t-online.de/sport/live-ticker/fussball/bundesliga/sdc_fm-59408/freiburg-stuttgart-bundesliga-im-liveticker.html"
+  - name: "VfB Stuttgart"
+    url: "https://www.vfb.de/de/vfb/profis/saison/bundesliga/2627/14-sc-freiburg----vfb-stuttgart-/"
+  - name: "news.de"
+    url: "https://www.news.de/sport/860286841/sc-freiburg-vs-vfb-stuttgart-am-20-12-2026-in-der-bundesliga-26-27-tv-spielbericht-tore-aufstellung-und-tabelle-in-der-zusammenfassung/1/"
 ---
-Tre matcher återstår i Bundesligas 14:e omgång.
+SC Freiburg tog tre poäng i söndagens derby mot VfB Stuttgart och vann med 2–1 på Europa-Park Stadion inför 34 700 åskådare.
 
-Klockan 15.30 tar SC Freiburg emot VfB Stuttgart i ett derby mellan två lag från Baden-Württemberg på Europa-Park Stadion. Sven Jablonski dömer. Freiburg gick in i helgen som fyra med 27 poäng på 13 matcher och har ett av ligans bästa försvar med 14 insläppta mål. Stuttgart har 17 poäng, också efter 13 matcher, och en negativ målskillnad, 21–23.
+Yuito Suzuki gav Freiburg ledningen efter en dryg kvart, och hemmalaget gick till paus med 1–0. Direkt efter pausvilan kvitterade Maximilian Mittelstädt för Stuttgart på passning från Chris Führich.
 
-Klockan 17.30 möts Union Berlin och Hoffenheim i huvudstaden, och omgången avslutas 19.30 med Schalke 04 mot Borussia Mönchengladbach.
+Freiburg trodde sig ha tagit ledningen igen en kvart in i andra halvlek, men Lukas Küblers mål dömdes bort för offside. I slutminuterna fick Stuttgarts Angelo Stiller sitt andra gula kort och utvisades, och på tilläggstid nickade Keisuke Goto in segermålet.
 
-Tiderna är svensk tid.
+Freiburg har nu 30 poäng efter 14 omgångar, en poäng bakom serieledande Leverkusen. Stuttgart står kvar på 17 poäng.
+
+I söndagens övriga Bundesligamatcher vann Hoffenheim med 5–1 borta mot Union Berlin och Schalke slog Mönchengladbach med 2–1.

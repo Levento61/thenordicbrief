@@ -3,7 +3,7 @@ title: "Kristersson i jultalet: Säkerhetsläget en fråga om liv och död"
 summary: "Statsminister Ulf Kristersson (M) lyfte kriget i Ukraina och hybridattacker mot Europa i sitt jultal på fjärde advent. Han tackade också dem som arbetar under helgerna."
 section: sverige
 date: 2026-12-20T13:00:00
-featured: true
+featured: false
 sources:
   - name: "Regeringen – Statsministerns jultal"
     url: "https://www.regeringen.se/tal/2026/12/tal-statsministerns-jultal/"

@@ -1,17 +1,22 @@
 ---
-title: "I kväll: Sarri tar emot sitt gamla Napoli – pressad Allegri gästar Bergamo"
-summary: "Atalanta och Napoli avslutar söndagens Serie A-program klockan 20.45. Lagen skiljs åt av två poäng i mittenstriden."
+title: "Napoli tappade ledningen två gånger – 2–2 mot Atalanta i Bergamo"
+summary: "Napoli ledde två gånger mot Atalanta men fick nöja sig med 2–2. Massimiliano Allegris lag har nu gått fyra ligamatcher i rad utan seger."
 section: fotboll
 date: 2026-12-20T18:00:00
+updated: 2026-12-21T08:00:00
 featured: false
 sources:
-  - name: "Tuttosport"
-    url: "https://www.tuttosport.com/news/calcio/serie-a/2026/12/18-153376259/atalanta-napoli_probabili_formazioni_e_diretta_dove_si_vede_in_tv_e_streaming"
-  - name: "Il Sussidiario"
-    url: "https://www.ilsussidiario.net/news/probabili-formazioni-atalanta-napoli-quote-ancora-tanti-dubbi-serie-a-oggi-domenica-20-dicembre-2026/3031819/"
+  - name: "Adnkronos"
+    url: "https://www.adnkronos.com/sport/diretta-atalanta-napoli-oggi-serie-a-live_4dpm6yXZqHQoXYxvZH5niD"
+  - name: "beIN Sports"
+    url: "https://www.beinsports.com/en-us/soccer/serie-a/articles/atalanta-2-2-napoli-allegris-side-surrender-lead-twice-in-bergamo-thriller-2026-12-20"
 ---
-Söndagens sista match i Serie A spelas i Bergamo, där Atalanta tar emot Napoli klockan 20.45 svensk tid. Matchen blir ett återseende för Atalantas tränare Maurizio Sarri, som tidigare ledde Napoli. På andra bänken sitter Massimiliano Allegri, som är under press efter en svag höst.
+Maurizio Sarris möte med sitt gamla Napoli slutade oavgjort, 2–2, i söndagens sista Serie A-match i Bergamo.
 
-Inför omgången hade Atalanta 22 poäng på 15 matcher och Napoli 20. Hemmalaget är i form, med tre segrar och två oavgjorda i de fem senaste ligamatcherna. Napoli åkte i veckan ur Coppa Italia efter förlust på straffar mot Fiorentina.
+Rasmus Højlund gav Napoli ledningen efter ungefär en kvart. Atalanta kvitterade fem minuter före paus när Franck Kessié satte en straff, sedan Rafa Marín fällt Mario Pasalic. I början av tilläggstiden i första halvlek nickade Scott McTominay in 2–1 för gästerna efter en VAR-kontroll.
 
-Hos Atalanta hänger Franck Kessiés plats på mittfältet på hur han mår. Napoli väntas enligt italienska medier spela med Badiashile och Marin som mittbackar, eftersom Amir Rrahmani inte väntas vara aktuell. Domare är Mariani från Aprilia.
+Efter drygt en timmes spel kvitterade Nikola Krstović för Atalanta, även han efter att VAR granskat en möjlig offside.
+
+Resultatet förlänger Napolis tunga period: laget har inte vunnit i ligan sedan 1–0 mot Torino den 21 november. Napoli avslutar året på tionde plats, sex poäng bakom Juventus på Conference League-platsen.
+
+Serie A tar nu juluppehåll. Napoli gästar Parma och Atalanta Udinese den 3 januari.
