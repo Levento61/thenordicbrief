@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T06:43:12+00:00",
- "as_of": "24 dec 07.43",
+ "updated": "2026-12-24T14:24:21+00:00",
+ "as_of": "24 dec 15.24",
  "source": "TradingView, Yahoo Finance, Riksbanken",
  "groups": [
   {
@@ -13,7 +13,7 @@
      "raw": 3364.9077,
      "change_pct": 1.37,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
@@ -23,7 +23,7 @@
      "raw": 7378.44,
      "change_pct": 0.82,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "raw": 25028.9624,
      "change_pct": 1.14,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
@@ -43,7 +43,7 @@
      "raw": 23579.006,
      "change_pct": 0.83,
      "source": "Yahoo Finance",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     }
    ]
@@ -54,31 +54,31 @@
     {
      "key": "btc",
      "name": "Bitcoin",
-     "value": "47 764 USD",
-     "raw": 47764.27,
-     "change_pct": 1.61,
+     "value": "48 400 USD",
+     "raw": 48400.0,
+     "change_pct": 2.96,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "eth",
      "name": "Ethereum",
-     "value": "1 545 USD",
-     "raw": 1544.61,
-     "change_pct": 1.32,
+     "value": "1 566 USD",
+     "raw": 1565.71,
+     "change_pct": 2.7,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "sol",
      "name": "Solana",
-     "value": "59,58 USD",
-     "raw": 59.58,
-     "change_pct": 0.69,
+     "value": "60,44 USD",
+     "raw": 60.44,
+     "change_pct": 2.15,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     }
    ]
@@ -89,31 +89,31 @@
     {
      "key": "eursek",
      "name": "EUR/SEK",
-     "value": "11,21",
-     "raw": 11.20507,
-     "change_pct": -0.06,
+     "value": "11,24",
+     "raw": 11.2358,
+     "change_pct": 0.21,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "usdsek",
      "name": "USD/SEK",
      "value": "10,49",
-     "raw": 10.4864,
-     "change_pct": -0.14,
+     "raw": 10.49489,
+     "change_pct": -0.06,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "jpysek",
      "name": "JPY/SEK",
      "value": "0,0644",
-     "raw": 0.06439,
-     "change_pct": -0.2,
+     "raw": 0.06444,
+     "change_pct": -0.12,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     }
    ]
@@ -128,37 +128,37 @@
      "raw": 2.0,
      "change_pct": null,
      "source": "Riksbanken",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "gold",
      "name": "Guld",
-     "value": "3 655,92 USD",
-     "raw": 3655.92,
-     "change_pct": 0.85,
+     "value": "3 637,66 USD",
+     "raw": 3637.66,
+     "change_pct": 0.34,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "brent",
      "name": "Brent",
-     "value": "87,64 USD",
-     "raw": 87.64,
-     "change_pct": -0.66,
+     "value": "87,54 USD",
+     "raw": 87.54,
+     "change_pct": -0.8,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     },
     {
      "key": "natgas",
      "name": "Naturgas",
-     "value": "3,484 USD",
-     "raw": 3.484,
-     "change_pct": -1.67,
+     "value": "3,438 USD",
+     "raw": 3.438,
+     "change_pct": -2.96,
      "source": "TradingView",
-     "as_of": "2026-12-24T06:43:12+00:00",
+     "as_of": "2026-12-24T14:24:21+00:00",
      "stale": false
     }
    ]
