@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T00:09:14+00:00",
- "as_of": "25 dec 01.09",
+ "updated": "2026-12-25T05:51:50+00:00",
+ "as_of": "25 dec 06.51",
  "source": "TradingView, Yahoo Finance, Riksbanken",
  "groups": [
   {
@@ -13,7 +13,7 @@
      "raw": 3364.9077,
      "change_pct": 1.37,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
@@ -23,7 +23,7 @@
      "raw": 7430.93,
      "change_pct": 0.71,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
@@ -33,7 +33,7 @@
      "raw": 25187.1508,
      "change_pct": 0.63,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
@@ -43,7 +43,7 @@
      "raw": 23745.47,
      "change_pct": 0.71,
      "source": "Yahoo Finance",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     }
    ]
@@ -54,31 +54,31 @@
     {
      "key": "btc",
      "name": "Bitcoin",
-     "value": "49 130 USD",
-     "raw": 49129.89,
-     "change_pct": -0.12,
+     "value": "49 697 USD",
+     "raw": 49697.02,
+     "change_pct": 1.04,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
      "key": "eth",
      "name": "Ethereum",
-     "value": "1 558 USD",
-     "raw": 1557.77,
-     "change_pct": -0.16,
+     "value": "1 574 USD",
+     "raw": 1574.46,
+     "change_pct": 0.91,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
      "key": "sol",
      "name": "Solana",
-     "value": "61,07 USD",
-     "raw": 61.07,
-     "change_pct": -0.16,
+     "value": "61,70 USD",
+     "raw": 61.7,
+     "change_pct": 0.87,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     }
    ]
@@ -89,31 +89,31 @@
     {
      "key": "eursek",
      "name": "EUR/SEK",
-     "value": "11,22",
-     "raw": 11.2247,
-     "change_pct": 0.02,
+     "value": "11,23",
+     "raw": 11.22792,
+     "change_pct": 0.04,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
      "key": "usdsek",
      "name": "USD/SEK",
      "value": "10,49",
-     "raw": 10.48939,
-     "change_pct": 0.05,
+     "raw": 10.4936,
+     "change_pct": 0.09,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
      "key": "jpysek",
      "name": "JPY/SEK",
      "value": "0,0644",
-     "raw": 0.06437,
-     "change_pct": 0.0,
+     "raw": 0.0644,
+     "change_pct": 0.05,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     }
    ]
@@ -128,17 +128,17 @@
      "raw": 2.0,
      "change_pct": null,
      "source": "Riksbanken",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
      "key": "gold",
      "name": "Guld",
-     "value": "3 636,51 USD",
-     "raw": 3636.506,
-     "change_pct": 0.3,
+     "value": "3 636,59 USD",
+     "raw": 3636.586,
+     "change_pct": 0.31,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
@@ -148,7 +148,7 @@
      "raw": 88.01,
      "change_pct": -0.27,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     },
     {
@@ -158,7 +158,7 @@
      "raw": 3.444,
      "change_pct": -2.79,
      "source": "TradingView",
-     "as_of": "2026-12-25T00:09:14+00:00",
+     "as_of": "2026-12-25T05:51:50+00:00",
      "stale": false
     }
    ]
