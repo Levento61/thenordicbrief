@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T10:24:02+00:00",
- "as_of": "30 dec 11.24",
+ "updated": "2026-12-30T17:51:26+00:00",
+ "as_of": "30 dec 18.51",
  "source": "TradingView, Yahoo Finance, Riksbanken",
  "groups": [
   {
@@ -9,41 +9,41 @@
     {
      "key": "omxs30",
      "name": "OMXS30",
-     "value": "3 388,44",
-     "raw": 3388.4393,
-     "change_pct": 0.23,
+     "value": "3 380,71",
+     "raw": 3380.7053,
+     "change_pct": 0.01,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "spx",
      "name": "S&P 500",
-     "value": "7 393,40",
-     "raw": 7393.4,
-     "change_pct": -0.34,
+     "value": "7 342,95",
+     "raw": 7342.95,
+     "change_pct": -0.68,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "nasdaq",
      "name": "Nasdaq",
-     "value": "24 936,33",
-     "raw": 24936.3321,
-     "change_pct": -0.61,
+     "value": "24 763,33",
+     "raw": 24763.3262,
+     "change_pct": -0.69,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "nyse",
      "name": "NYSE",
-     "value": "23 697,58",
-     "raw": 23697.582,
-     "change_pct": -0.15,
+     "value": "23 558,72",
+     "raw": 23558.72,
+     "change_pct": -0.59,
      "source": "Yahoo Finance",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     }
    ]
@@ -54,31 +54,31 @@
     {
      "key": "btc",
      "name": "Bitcoin",
-     "value": "48 603 USD",
-     "raw": 48603.23,
-     "change_pct": 1.19,
+     "value": "48 508 USD",
+     "raw": 48507.86,
+     "change_pct": 0.99,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "eth",
      "name": "Ethereum",
-     "value": "1 573 USD",
-     "raw": 1573.36,
-     "change_pct": 2.4,
+     "value": "1 561 USD",
+     "raw": 1561.21,
+     "change_pct": 1.61,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "sol",
      "name": "Solana",
-     "value": "60,22 USD",
-     "raw": 60.22,
-     "change_pct": 1.57,
+     "value": "59,02 USD",
+     "raw": 59.02,
+     "change_pct": -0.46,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     }
    ]
@@ -89,31 +89,31 @@
     {
      "key": "eursek",
      "name": "EUR/SEK",
-     "value": "11,23",
-     "raw": 11.2253,
-     "change_pct": 0.06,
+     "value": "11,22",
+     "raw": 11.21646,
+     "change_pct": -0.02,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "usdsek",
      "name": "USD/SEK",
      "value": "10,58",
-     "raw": 10.57756,
-     "change_pct": 0.18,
+     "raw": 10.577,
+     "change_pct": 0.17,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "jpysek",
      "name": "JPY/SEK",
      "value": "0,0647",
-     "raw": 0.0647,
-     "change_pct": 0.31,
+     "raw": 0.06474,
+     "change_pct": 0.37,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     }
    ]
@@ -128,27 +128,27 @@
      "raw": 2.0,
      "change_pct": null,
      "source": "Riksbanken",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "gold",
      "name": "Guld",
-     "value": "3 548,13 USD",
-     "raw": 3548.13,
-     "change_pct": 0.15,
+     "value": "3 514,04 USD",
+     "raw": 3514.041,
+     "change_pct": -0.81,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
      "key": "brent",
      "name": "Brent",
-     "value": "85,41 USD",
-     "raw": 85.41,
-     "change_pct": -1.96,
+     "value": "84,95 USD",
+     "raw": 84.95,
+     "change_pct": -2.49,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     },
     {
@@ -158,7 +158,7 @@
      "raw": 2.736,
      "change_pct": -1.08,
      "source": "TradingView",
-     "as_of": "2026-12-30T10:24:02+00:00",
+     "as_of": "2026-12-30T17:51:26+00:00",
      "stale": false
     }
    ]
